@@ -1,5 +1,5 @@
 
-download [board case stl](https://www.thingiverse.com/thing:3857748) for ender3 printer
-
+## download [board case stl](https://www.thingiverse.com/thing:3857748) for ender3 printer
+anyone who changes or adds anything is appreciated.
 
 ![case](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/case.jpg)
