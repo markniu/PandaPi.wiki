@@ -1,6 +1,9 @@
 ## 1. RasberryPi img of PandaPi download link:
 
-[PandaPi img](https://drive.google.com/open?id=1uF02VOtW8U_Rh6nrCRZ1LV7nEt7S-ND2)
+**[PandaPi img](https://drive.google.com/open?id=11bTaPQkJL8wXq3g01iOwtcU6IFGmBLbJ)**
+
+**Image not compatible with Raspberry Pi 4**, because our image is based on the octoprint img which now not compatible with Pi4.
+Raspberry Pi 3B or 3B+ strongly recommended!
 
 ## 2. Writing this image to the SD card
 Before you start, don't forget to check the SD card requirements.
