@@ -15,5 +15,5 @@ exp1---->exp1
 
 exp2---->exp2
 
-this LCD board have the notched connectors the wrong way around.cut off the notches on the cables and insert them upside down.
+The notch connectors on this LCD panel are reversed. Cut the notches on the cable and insert them upside down.
 ![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/reprap.jpg)
