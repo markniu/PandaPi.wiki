@@ -14,5 +14,6 @@ exp2---->exp2
 exp1---->exp1
 
 exp2---->exp2
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/reprap0.jpg)
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/reprap1.jpg)
+
+this LCD board have the notched connectors the wrong way around.cut off the notches on the cables and insert them upside down.
+![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/reprap.jpg)
