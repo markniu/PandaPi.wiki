@@ -3,7 +3,7 @@
 
 
 ## 1. connect to LCD128*64:
-there are 2 type of LCD128*64: 
+support 2 type of LCD128*64: 
 * Creality UniversalLCD128*64
 * RepRapDiscount Full Graphic Smart Controller
 
