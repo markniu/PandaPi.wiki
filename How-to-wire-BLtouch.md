@@ -7,6 +7,7 @@
 2Pin | 	Black(GND) , White(Zmin) |  G(GND) , Zmin
 
 ![](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/104048.jpg)
+
 ### Rearrange the position of BLTOUCH(Brown(GND), Red(5V)) cables.
 you can rearrange the position of cables by tweezers or cutter like in the picture.
 ![](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/BLrearrange.jpg)
@@ -14,11 +15,10 @@ you can rearrange the position of cables by tweezers or cutter like in the pictu
 
 ## note:
 Because the GPIO of the Raspberry Pi is 3.3V,so need to set the BLTOUCH in 3.3v logic mode.
-* BLTOUCH2.X:
-cut here for 3.3V logic 
+* **BLTOUCH2.X**:
 
 ![](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/BLv2.jpg)
 
-* BLTOUCH3.X:
+* **BLTOUCH3.X**:
 
 Logic Voltage Free,no need to change anything.
