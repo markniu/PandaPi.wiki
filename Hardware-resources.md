@@ -2,6 +2,9 @@
 ##               See the menu on the right for more details.
 
 ## Hardware resources
+
+![board diagram](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/connector.jpg)
+
 RaspberryPi | Pi 4/3B/3B+ | .
 --- | --- | --- 
 Extruders | 	1 | 	 
