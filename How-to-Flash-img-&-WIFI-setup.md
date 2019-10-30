@@ -1,8 +1,8 @@
 ## 1. RasberryPi img of PandaPi download link:
 
-**[PandaPi img for Pi3](https://drive.google.com/file/d/1YER1ifL04VvRl-3r5tWM1c5DRfgNT1E5/view?usp=sharing)**
+**[PandaPi img for Pi3b+/Pi3b](https://drive.google.com/file/d/1YER1ifL04VvRl-3r5tWM1c5DRfgNT1E5/view?usp=sharing)**
 
-**[PandaPi img for Pi4](https://we.tl/t-vETVM3ufaD)**
+**[PandaPi img for Pi4b](https://we.tl/t-vETVM3ufaD)**
 
 **Image not compatible with Raspberry Pi 4**, because our image is based on the octoprint img which now not compatible with Pi4.
 Raspberry Pi 3B or 3B+ strongly recommended!
