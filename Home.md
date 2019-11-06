@@ -2,15 +2,16 @@
  
 * [Flashing RaspberrPi img](https://github.com/markniu/PandaPi/wiki/How-to-Flash-img-&-WIFI-setup)
 
-* [wiring](https://github.com/markniu/PandaPi/wiki/How-to-wire)
+* [Wiring](https://github.com/markniu/PandaPi/wiki/How-to-wire)
 
 **Advanced topics:**
+
+* [How to Edit Marlin code](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code)
 
 * [How to Find Raspberry IP](https://github.com/markniu/PandaPi/wiki/How-to-Find-Raspberry-IP)
 
 * [How to run OctoPrint](https://github.com/markniu/PandaPi/wiki/How-to-run-OctoPrint)
 
-* [How to Edit Marlin code](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code)
 
 * [where to download board case](https://github.com/markniu/PandaPi/wiki/where-to-download--board-case)
 
