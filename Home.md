@@ -1,5 +1,19 @@
-Quickstart：
+**Quick start guide**：
  
- 1. [Flashing RaspberrPi img](https://github.com/markniu/PandaPi/wiki/How-to-Flash-img-&-WIFI-setup)
+* [Flashing RaspberrPi img](https://github.com/markniu/PandaPi/wiki/How-to-Flash-img-&-WIFI-setup)
 
- 2. [wiring](https://github.com/markniu/PandaPi/wiki/How-to-wire)
+* [wiring](https://github.com/markniu/PandaPi/wiki/How-to-wire)
+
+**Advanced topics:**
+
+* [How to Find Raspberry IP](https://github.com/markniu/PandaPi/wiki/How-to-Find-Raspberry-IP)
+
+* [How to run OctoPrint](https://github.com/markniu/PandaPi/wiki/How-to-run-OctoPrint)
+
+* [How to Edit Marlin code](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code)
+
+* [where to download board case](https://github.com/markniu/PandaPi/wiki/where-to-download--board-case)
+
+* [How to flash MCU firmware](https://github.com/markniu/PandaPi/wiki/How-to-flash-MCU-firmware)
+
+* [How to wire BLtouch](https://github.com/markniu/PandaPi/wiki/How-to-wire-BLtouch)
