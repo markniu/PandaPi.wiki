@@ -3,7 +3,7 @@ https://github.com/markniu/PandaPi
 make sure the U disk's format is fat32.
 **2. plug U disk into the raspberryPi board.**
 
-**3. open the http://RaspberryPi_IP:8080/ with browser on your computer or phone.**
+**3. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone.**
 
 ![Opensource](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/web.png)
 
