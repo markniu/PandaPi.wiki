@@ -5,7 +5,7 @@ make sure the U disk's format is fat32.
 
 **3. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone.**
 
-![Opensource](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/web.png)
+![Opensource](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/web.png)
 
 **4. you can see all the source code of the U disk.**
   
