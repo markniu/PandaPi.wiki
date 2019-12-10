@@ -22,3 +22,12 @@ after:
 #define X_DRIVER_TYPE  TMC2209  
 #define Y_DRIVER_TYPE  TMC2209 
 ```
+
+before:
+```c
+#define BAUDRATE 115200
+```
+after:
+```c
+#define BAUDRATE 9600
+```
