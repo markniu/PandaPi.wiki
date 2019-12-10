@@ -6,7 +6,7 @@
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/tmc2209_2.jpg)
 
 
-## Enable the TMC2209
+## Configure TMC2209
 
 [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
 
