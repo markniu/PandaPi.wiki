@@ -23,6 +23,7 @@ after:
 #define Y_DRIVER_TYPE  TMC2209 
 ```
 2. change baudrate to 9600
+
 before:
 ```c
 #define BAUDRATE 115200
