@@ -1,4 +1,6 @@
-## Wiring
+## Wiring 
+### [BIGTREETECH TMC2209 driver](https://www.biqu.equipment/collections/stepper-motor-board/tmc2209)
+### [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/tmc2209_0.jpg)
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/tmc2209_1.jpg)
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/tmc2209_2.jpg)
