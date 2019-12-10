@@ -8,7 +8,7 @@
 
 ## Configure TMC2209
 
-[Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
+1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
 
 before:
 ```c
@@ -22,7 +22,7 @@ after:
 #define X_DRIVER_TYPE  TMC2209  
 #define Y_DRIVER_TYPE  TMC2209 
 ```
-
+2. change baudrate to 9600
 before:
 ```c
 #define BAUDRATE 115200
