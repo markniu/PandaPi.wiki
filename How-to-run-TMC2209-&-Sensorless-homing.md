@@ -32,3 +32,6 @@ after:
 ```c
 #define BAUDRATE 9600
 ```
+
+### [Testing Video](https://www.youtube.com/watch?v=7U5ouMmM4vU)
+
