@@ -1,4 +1,4 @@
-**1. download the source code https://github.com/markniu/PandaPi
+**1. download the source code** https://github.com/markniu/PandaPi
 ![download](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/download.jpg)
 
 **2. copy the souce code folder "pandapi"into the root directory of a U disk.**
