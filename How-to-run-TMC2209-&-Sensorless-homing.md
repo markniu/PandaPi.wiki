@@ -32,6 +32,8 @@ after:
 ```c
 #define BAUDRATE 9600
 ```
+3. click"Save this file" and "Verify", and then "Run"
 
+good luck!
 ### [Testing Video](https://www.youtube.com/watch?v=7U5ouMmM4vU)
 
