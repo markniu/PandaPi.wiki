@@ -5,7 +5,7 @@
 RaspberryPi | Pi 4B/3B/3B+  | .
 --- | --- | --- 
 Extruders | 	1 | 	 
-Controlled Fans | 	3	 |  1 board self controlled
+Controlled Fans | 	3	 |  FAN0:hotend cooler,it will be opened if the temperature is higher than 60°C.FAN1:model cooler, controlled by the gcode file or gcode command, M106: Set Fan Speed "M106 S255", M107: Fan Off.FAN2:board cooler,If the driver is working, it will be opened.
 Heaters   | 	2	 |  
 Endstops   | 	3	 | 
 Temp sens   | 	2	 |  100K NTC (thermal resistance)	
