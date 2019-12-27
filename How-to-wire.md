@@ -19,3 +19,14 @@ exp2---->exp2
 
 The notch connectors on this LCD panel are reversed. Cut the notches on the cable and insert them upside down.
 ![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/reprap.jpg)
+
+## 2. Fans:
+* FAN0:hotend cooler,it will be opened if the temperature is higher than 60°C.
+* FAN1:model cooler, controlled by the gcode file or gcode command, 
+
+  M106: Set Fan Speed 0~255, E.g "M106 S255",
+
+  M107: Fan Off.
+* FAN2:board cooler,If the driver is working, it will be opened.
+
+   Because the MCU control all the Fans and heaters,and it can not be changed by the marlin code. if you want to re-define them the best way is to re-splice the fan connectors.
