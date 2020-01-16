@@ -1,6 +1,11 @@
 ##                         Board connector view
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/connector.jpg)
 
+board V1.0
+
+![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/connector.jpg)
+board V2.0
+
+![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/44915.jpg)
 
 ## 1. connect to LCD128*64:
 support 2 type of LCD128*64: 
