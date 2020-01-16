@@ -8,7 +8,7 @@
 
 ![](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/104048.jpg)
 
-### Rearrange the position of BLTOUCH(Brown(GND), Red(5V)) cables.
+### Rearrange the position of BLTOUCH(Brown(GND), Red(5V)) cables for board V1.0.
 you can rearrange the position of cables by tweezers or cutter like in the picture.
 ![](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/BLrearrange.jpg)
 
