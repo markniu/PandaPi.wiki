@@ -1,6 +1,7 @@
 ## Wiring 
-### [BIGTREETECH TMC2209 driver](https://www.biqu.equipment/collections/stepper-motor-board/tmc2209)
-### [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
+ [BIGTREETECH TMC2209 driver](https://www.biqu.equipment/collections/stepper-motor-board/tmc2209)
+
+ [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 
 * **Enable Uart control**
 
@@ -44,5 +45,5 @@ after:
 3. click"Save this file" and "Verify", and then "Run"
 
 good luck!
-### [Testing Video](https://www.youtube.com/watch?v=7U5ouMmM4vU)
+
 
