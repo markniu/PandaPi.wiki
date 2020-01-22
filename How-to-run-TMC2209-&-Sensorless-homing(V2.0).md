@@ -6,11 +6,11 @@
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/uart.jpg) 
 
-* **close sensorless homing**
+* **Close sensorless homing**
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/not_sensorless_home.jpg)
 
-* **open sensorless homing**
+* **Open sensorless homing**
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/sensorless.jpg) 
 
