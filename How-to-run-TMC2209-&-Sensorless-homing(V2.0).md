@@ -1,9 +1,18 @@
 ## Wiring 
 ### [BIGTREETECH TMC2209 driver](https://www.biqu.equipment/collections/stepper-motor-board/tmc2209)
 ### [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
-![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/uart.jpg)
-![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/sensorless.jpg)
+
+* **Enable Uart control**
+
+![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/uart.jpg) 
+
+* **close sensorless homing**
+
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/not_sensorless_home.jpg)
+
+* **open sensorless homing**
+
+![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/sensorless.jpg) 
 
 
 ## Configure TMC2209
