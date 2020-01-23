@@ -7,7 +7,7 @@
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/uart.jpg) 
 
-* **Close sensorless homing**
+* **Close sensorless homing**, if use X/Y endstops, please following this steps to close sensorless homing
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/not_sensorless_home.jpg)
 
