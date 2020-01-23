@@ -4,14 +4,14 @@
 * ## Hardware resources v1.0 
 RaspberryPi | Pi 4B/3B/3B+  | .
 --- | --- | --- 
-Extruders | 	1 | 	 
+Extruders | 	2 | 	 
 Controlled Fans | 	3	 |  FAN0:hotend cooler,it will be opened if the temperature is higher than 60°C.FAN1:model cooler, controlled by the gcode file or gcode command, M106: Set Fan Speed "M106 S255", M107: Fan Off.FAN2:board cooler,If the driver is working, it will be opened.
-Heaters   | 	2	 |  
+Heaters   | 	3	 |  
 Endstops   | 	3	 | 
-Temp sens   | 	2	 |  100K NTC (thermal resistance)	
+Temp sens   | 	3	 |  100K NTC (thermal resistance)	
 SWD   | 	1	 | STlinkV2
 Serial port chip   | 	CH340G	 | 
-stepper driver   |  4*(TMC2209/TMC2208/A4988/TMC2130)	 | Modular, replaceable,uart for TMC2209 sensorless endstop
+stepper driver   |  6*(TMC2209/TMC2208/A4988)	 | Modular, replaceable,uart for TMC2209 sensorless endstop
 Input   | 	9~35V 20A max	 | power both the board and the Raspberry Pi
 heater Output   | 	15Amax	 | 
 MCU   | 	stm32	 |  
