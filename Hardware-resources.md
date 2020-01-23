@@ -1,5 +1,5 @@
 
-![board diagram](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/44915.jpg)
+![board diagram](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/44915.jpg)
 ![board diagram](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/pandapi_gpio.jpg)
 * ## Hardware resources v1.0 
 RaspberryPi | Pi 4B/3B/3B+  | .
