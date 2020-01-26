@@ -1,7 +1,7 @@
 ![board diagram](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/tyyy.jpg)
 
 
-install desktop on raspberry pi
+1. install desktop on raspberry pi
 
 https://octoprint.org/blog/2016/05/02/new-octopi-release-0-13-0/
 
@@ -11,14 +11,16 @@ headless network appliance), but in case you need it, we also put a little helpe
 
 install the desktop environment. Just SSH into your OctoPi instance, execute
 
-sudo ./scripts/install-desktop
+`sudo ./scripts/install-desktop`
+
 and then follow the instructions.
 
 
-install firefox
+2. install firefox
 
-sudo apt install firefox-esr
+`sudo apt install firefox-esr`
 
 
 
-open http://localhost in firefox web browser.
+3. open http://localhost in firefox web browser.
+
