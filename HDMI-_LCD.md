@@ -5,11 +5,9 @@
 
 https://octoprint.org/blog/2016/05/02/new-octopi-release-0-13-0/
 
-The desktop subsystem is not included by default anymore since most people don’t actually use it (OctoPi is meant to run as a 
+The desktop subsystem is not included by default anymore since most people don’t actually use it (OctoPi is meant to run as a headless network appliance), but in case you need it, we also put a little helper script on there which will allow you to quickly 
 
-headless network appliance), but in case you need it, we also put a little helper script on there which will allow you to quickly 
-
-install the desktop environment. Just SSH into your OctoPi instance, execute
+install the desktop environment. Just SSH or keyboard into your OctoPi instance, execute
 
 `sudo ./scripts/install-desktop`
 
