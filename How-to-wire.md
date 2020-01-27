@@ -24,7 +24,7 @@ exp2---->exp2
 
 The notch connectors on this LCD panel are reversed. Cut the notches on the cable and insert them upside down.
 ![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/reprap.jpg)
-
+![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/exp1.jpg)
 ## 2. Fans:
 * FAN0:hotend cooler,it will be opened if the temperature is higher than 60°C.
 * FAN1:model cooler, controlled by the gcode file or gcode command, 
