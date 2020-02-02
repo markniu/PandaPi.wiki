@@ -7,7 +7,7 @@
 
 2. Install flash tool [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html)
 
-3. Download MCU firmware: right click to save [MCU hex](https://github.com/markniu/PandaPi/tree/master/firmware) file.
+3. Download MCU firmware: [MCU hex](https://github.com/markniu/PandaPi/tree/master/firmware) file.
 
 4. Connect STLinkV2 to PC,Start to flash.
 
