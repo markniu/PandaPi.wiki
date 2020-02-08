@@ -22,3 +22,16 @@ Because the GPIO of the Raspberry Pi is 3.3V,so need to set the BLTOUCH in 3.3v 
 * **BLTOUCH3.X**:
 
 Logic Voltage Free,no need to change anything.
+
+## Configure TMC2209
+
+1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "configuration.h", find the BLtouch and enable it like the following
+
+before:
+```c
+// #define BLTOUCH
+```
+after:
+```c
+ #define BLTOUCH
+```
