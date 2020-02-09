@@ -1,7 +1,7 @@
 
 ## Wiring
 
- Pin | BLTOUCH | PandaPi Shield
+ Pin | [BLTOUCH](https://www.antclabs.com/) | [PandaPi](https://www.tindie.com/products/17947/)
 --- | --- | --- 
 3Pin | 	Brown(GND) , Red(5V) , Orange(control signal) | 5V , G(GND) , S(control signal)
 2Pin | 	Black(GND) , White(Zmin) |  G(GND) , Zmin
