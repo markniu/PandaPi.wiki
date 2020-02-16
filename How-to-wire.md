@@ -2,10 +2,10 @@
 
 board V1.0
 
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/connector.jpg)
+![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/connector.jpg)
 board V2.0
 
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/44915.jpg)
+![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/44915.jpg)
 
 ## 1. connect to LCD128*64:
 support 2 type of LCD128*64: 
@@ -16,15 +16,15 @@ support 2 type of LCD128*64:
 exp1---->exp1
 
 exp2---->exp2
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/enderlcd.jpg)
+![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/enderlcd.jpg)
 ### 2)connect to RepRapDiscount Full Graphic Smart Controller
 exp1---->exp1
 
 exp2---->exp2
 
 The notch connectors on this LCD panel are reversed. Cut the notches on the cable and insert them upside down.
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/reprap.jpg)
-![connectors](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/exp1.jpg)
+![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/reprap.jpg)
+![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/exp1.jpg)
 ## 2. Fans:
 * FAN0:hotend cooler,it will be opened if the temperature is higher than 60°C.
 * FAN1:model cooler, controlled by the gcode file or gcode command, 
