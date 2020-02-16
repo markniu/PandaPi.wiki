@@ -5,15 +5,15 @@
 
 * **Enable Uart control**
 
-![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/uart.jpg) 
+![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/uart.jpg) 
 
 * **Close sensorless homing**, if use X/Y endstops, please following this steps to close sensorless homing
 
-![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/not_sensorless_home.jpg)
+![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg)
 
 * **Open sensorless homing**
 
-![tmc2209](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/sensorless.jpg) 
+![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
 
 
 ## Configure TMC2209
