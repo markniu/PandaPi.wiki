@@ -1,4 +1,4 @@
-![board diagram](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/tyyy.jpg)
+![board diagram](https://raw.githubusercontent.com/markniu/doc_test/master/imges/tyyy.jpg)
 
 
 **1. install desktop on raspberry pi**
