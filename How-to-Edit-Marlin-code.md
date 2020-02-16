@@ -1,5 +1,5 @@
 **1. download the source code** https://github.com/markniu/PandaPi
-![download](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/download.jpg)
+![download](https://raw.githubusercontent.com/markniu/doc_test/master/imges/download.jpg)
 
 **2. copy the souce code folder "pandapi"into the root directory of a U disk.**
 make sure the U disk's format is fat32.
@@ -8,7 +8,7 @@ make sure the U disk's format is fat32.
 
 **4. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone.**
 
-![Opensource](https://raw.githubusercontent.com/markniu/PandaPi/master/doc/image/compile.jpg)
+![Opensource](https://raw.githubusercontent.com/markniu/doc_test/master/imges/compile.jpg)
 
 **5. you can see all the source code of the U disk.**
   
