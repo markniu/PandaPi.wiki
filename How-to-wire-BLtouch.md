@@ -7,7 +7,7 @@
 2Pin | 	Black(GND) , White(Zmin) |  G(GND) , Zmin
 
 ![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/104048.jpg)
-
+![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/bltouch1.jpg)
 ### Rearrange the position of BLTOUCH(Brown(GND), Red(5V)) cables for board V1.0.
 you can rearrange the position of cables by tweezers or cutter like in the picture.
 ![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/BLrearrange.jpg)
