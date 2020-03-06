@@ -3,15 +3,20 @@
 
  [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 
-* **Enable Uart control**
+1. **Enable Uart control**
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/uart.jpg) 
 
-* **Close sensorless homing**, if use X/Y endstops, please following this steps to close sensorless homing
+2. **Set address using jumpers**
+![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/115747.jpg) 
+
+3. **sensorless pin**
+
+**Close sensorless homing**, if use X/Y endstops, please following this steps to close sensorless homing
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg)
 
-* **Open sensorless homing**
+**Open sensorless homing**
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
 
