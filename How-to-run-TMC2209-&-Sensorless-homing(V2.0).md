@@ -16,9 +16,9 @@
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
 
 
-## Configure TMC2209
+## Configure TMC2209 for Marlin1.9
 
-1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
+1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "Configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
 
 before:
 ```c
@@ -42,7 +42,38 @@ after:
 ```c
 #define BAUDRATE 9600
 ```
-3. click"Save this file" and "Verify", and then "Run"
+## Configure TMC2209 for Marlin2.0.x
+
+1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "Configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
+
+before:
+```c
+#define X_DRIVER_TYPE  A4988 
+#define Y_DRIVER_TYPE  A4988 
+```
+after:
+```c
+#define X_DRIVER_TYPE  TMC2209  
+#define Y_DRIVER_TYPE  TMC2209 
+```
+2. make sure the baudrate to 115200
+
+```c
+#define BAUDRATE 115200
+```
+3. Open the sensorless homing in Configuration_adv.h
+before:
+```c
+//#define SENSORLESS_HOMING // StallGuard capable drivers only
+
+```
+after:
+```c
+#define SENSORLESS_HOMING // StallGuard capable drivers only
+
+```
+
+##  click"Save this file" and "Verify", and then "Run"
 
 good luck!
 
