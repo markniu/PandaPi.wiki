@@ -62,6 +62,7 @@ after:
 #define BAUDRATE 115200
 ```
 3. Open the sensorless homing in Configuration_adv.h
+
 before:
 ```c
 //#define SENSORLESS_HOMING // StallGuard capable drivers only
