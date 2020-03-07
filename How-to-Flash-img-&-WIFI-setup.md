@@ -3,7 +3,7 @@
 
 **[PandaPi img for Pi3b+/Pi3b](https://drive.google.com/drive/folders/1xlkQJ8b27y8HGENpcFRK6kwLv7XOTpJY?usp=sharing)**
 
-**[PandaPi img for Pi4b](https://drive.google.com/drive/folders/1xlkQJ8b27y8HGENpcFRK6kwLv7XOTpJY?usp=sharing)**
+**[PandaPi img for Pi4b](https://mega.nz/#F!qJgHzRwB!Sl6hKYqNDLAtKXnzekdB3A)**
 
 last update 2019 november 4
 
