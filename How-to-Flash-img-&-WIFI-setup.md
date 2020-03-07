@@ -1,7 +1,7 @@
 ## 1. RasberryPi img of PandaPi download link:
 
 
-**[PandaPi img for Pi3b+/Pi3b](https://drive.google.com/drive/folders/1xlkQJ8b27y8HGENpcFRK6kwLv7XOTpJY?usp=sharing)**
+**[PandaPi img for Pi3b+/Pi3b](https://mega.nz/#F!qJgHzRwB!Sl6hKYqNDLAtKXnzekdB3A)**
 
 **[PandaPi img for Pi4b](https://mega.nz/#F!qJgHzRwB!Sl6hKYqNDLAtKXnzekdB3A)**
 
