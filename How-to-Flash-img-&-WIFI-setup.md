@@ -5,7 +5,7 @@
 
 **[PandaPi img for Pi4b](https://mega.nz/#F!qJgHzRwB!Sl6hKYqNDLAtKXnzekdB3A)**
 
-last update 2019 november 4
+
 
 ## 2. Writing this image to the SD card
 Before you start, don't forget to check the SD card requirements.
