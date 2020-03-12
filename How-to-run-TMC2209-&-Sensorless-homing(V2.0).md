@@ -81,4 +81,6 @@ after:
 
 good luck!
 
+[sensorless homing video](www.youtube.com/embed/cYs7UHoJdQk)
+
 
