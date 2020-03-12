@@ -3,12 +3,12 @@
 
  [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 
-1. **Enable Uart control**
+## 1. **Connect Uart Tx pin**
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/uart.jpg) 
 
 
-2. **sensorless pin**
+## 2. **sensorless pin**
 
 **disconnect sensorless homing pin**, if use X/Y endstops, please following this steps to disconnect sensorless homing pin
 
