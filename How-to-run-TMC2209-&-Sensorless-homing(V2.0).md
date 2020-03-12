@@ -7,16 +7,14 @@
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/uart.jpg) 
 
-2. **Set address using jumpers**
-![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/115747.jpg) 
 
-3. **sensorless pin**
+2. **sensorless pin**
 
-**Close sensorless homing**, if use X/Y endstops, please following this steps to close sensorless homing
+**disconnect sensorless homing pin**, if use X/Y endstops, please following this steps to close sensorless homing
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg)
 
-**Open sensorless homing**
+**connect sensorless homing pin**
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
 
