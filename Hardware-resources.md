@@ -19,7 +19,7 @@ LCD   | 	Graphic128*64/CrealityLCD128*64/HDMI	 |
 on board FAN   | 	silent 24V self auto controlled	 | 
 Spacer screw   | 	Nylon spacer screw	 | 
 filament detect pin    | 	  reuse the SWD pin   | 	
-Bed leveling    | 	  BLtouch  | 	5V~36V Inductive sensor
+Bed leveling    | 	  BLtouch  | 	5V~36V Inductive sensor,since it have optocoupler
 Protection    | 	 4 autorecovery fuses and isolation components  | 	 on board for over-current and reverse polarity protection for board,drivers,raspberry pi.
 
 
