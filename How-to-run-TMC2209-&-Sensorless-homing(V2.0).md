@@ -10,7 +10,7 @@
 
 2. **sensorless pin**
 
-**disconnect sensorless homing pin**, if use X/Y endstops, please following this steps to close sensorless homing
+**disconnect sensorless homing pin**, if use X/Y endstops, please following this steps to disconnect sensorless homing pin
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg)
 
