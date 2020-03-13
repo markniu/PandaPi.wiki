@@ -4,7 +4,8 @@
 **2. copy the souce code folder "pandapi"into the root directory of a U disk.**
 make sure the U disk's format is fat32.
 
-**3. plug U disk into the raspberryPi board.**
+**3. plug U disk(USB drive) into the raspberryPi board.**
+![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/0908.jpg)
 
 **4. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone.**
 
