@@ -37,3 +37,4 @@ after:
 ```
 ## Calibrating BLTouch from LCD display controls.
 https://locxess.de/3d/BLTouch_Anleitung_englisch.pdf
+![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/bltouchc.jpg)
