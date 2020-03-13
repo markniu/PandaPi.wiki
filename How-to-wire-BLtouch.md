@@ -35,3 +35,5 @@ after:
 ```c
  #define BLTOUCH
 ```
+## Calibrating BLTouch from LCD display controls.
+https://locxess.de/3d/BLTouch_Anleitung_englisch.pdf
