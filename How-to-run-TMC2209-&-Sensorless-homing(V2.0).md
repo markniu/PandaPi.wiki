@@ -79,7 +79,7 @@ after:
 
 ##  click"Save this file" and "Verify", and then "Run"
 
-good luck!
+### Have fun!
 
 [sensorless homing video](www.youtube.com/embed/cYs7UHoJdQk)
 
