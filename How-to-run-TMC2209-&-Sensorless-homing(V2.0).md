@@ -79,6 +79,9 @@ after:
 
 ##  click"Save this file" and "Verify", and then "Run"
 
+you can also set the current or sensitive value of the sensorless homing on the screen.
+![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/100226.jpg) 
+
 ### Have fun!
 
 [sensorless homing video](www.youtube.com/embed/cYs7UHoJdQk)
