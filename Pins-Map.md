@@ -1,7 +1,7 @@
 
 ![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/pinmap.jpg)
 
-### **pins_PANDA_PI.h
+### pins_PANDA_PI.h
 ```c
 //
 // Steppers
@@ -32,7 +32,7 @@
 #define E2_ENABLE_PIN      0
 ```
 
-LCD Display pins  128*64  REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER
+**LCD Display pins  128*64  REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER**
 
 ```c
 
