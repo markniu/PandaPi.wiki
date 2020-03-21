@@ -1,5 +1,6 @@
 
-![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/pinmap.jpg)
+
+<img width="450"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/pinmap.jpg"/>
 
 ### pins_PANDA_PI.h
 ```c
