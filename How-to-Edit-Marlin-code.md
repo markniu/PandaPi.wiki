@@ -3,7 +3,7 @@
 ![Opensource](https://raw.githubusercontent.com/markniu/doc_test/master/imges/ed24.jpg)
 
 **2. Update source.**
-  Update to the newest marlin source code from pandapi github.
+  Update to the newest marlin source code from pandapi github,this update will overwirte the local files,and the old files will be backuped up.
 
 **3. Save changes.**
   If you changed the source code e.g Configuration.h,you need to save it.
