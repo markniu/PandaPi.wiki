@@ -1,5 +1,5 @@
 ![board diagram](https://raw.githubusercontent.com/markniu/doc_test/master/imges/tyyy.jpg)
-![board diagram](https://raw.githubusercontent.com/markniu/doc_test/master/imges/lcdd.jpg)
+
 
 
 **1. install desktop on raspberry pi**
