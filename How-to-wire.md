@@ -7,7 +7,10 @@ board V2.0
 
 ![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/44915.jpg)
 
-## 1. connect to LCD128*64:
+## 1. configure dirver :
+![dirvers](https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg)
+
+## 2. connect to LCD128*64:
 support 2 type of LCD128*64: 
 * Creality UniversalLCD128*64
 * RepRapDiscount Full Graphic Smart Controller
@@ -25,7 +28,7 @@ exp2---->exp2
 The notch connectors on this LCD panel are reversed. Cut the notches on the cable and insert them upside down.
 ![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/reprap.jpg)
 ![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/exp1.jpg)
-## 2. Fans:
+## 3. Fans:
 * FAN0:hotend cooler,it will be opened if the temperature is higher than 60°C.
 * FAN1:model cooler, controlled by the gcode file or gcode command, 
 
@@ -36,5 +39,4 @@ The notch connectors on this LCD panel are reversed. Cut the notches on the cabl
 
    Because the MCU control all the Fans and heaters,and it can not be changed by the marlin code. if you want to re-define them the best way is to re-splice the fan connectors.
 
-## 3. configure dirver :
-![dirvers](https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg)
+
