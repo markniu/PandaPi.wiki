@@ -35,3 +35,6 @@ The notch connectors on this LCD panel are reversed. Cut the notches on the cabl
 * FAN2:board cooler,If the driver is working, it will be opened.
 
    Because the MCU control all the Fans and heaters,and it can not be changed by the marlin code. if you want to re-define them the best way is to re-splice the fan connectors.
+
+## 3. configure dirver :
+![dirvers](https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg)
