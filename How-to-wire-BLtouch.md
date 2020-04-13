@@ -23,7 +23,7 @@ Because the GPIO of the Raspberry Pi is 3.3V,so need to set the BLTOUCH in 3.3v 
 
 Logic Voltage Free,no need to change anything.
 
-## Configure software Marlin
+## Configure software  
 
 1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "configuration.h", find the BLtouch and enable it like the following
 
@@ -35,6 +35,8 @@ after:
 ```c
  #define BLTOUCH
 ```
-## Calibrating BLTouch from LCD display controls.
+## Calibrating BLTouch from LCD display controls (Marlin1.x)
 
 ![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/bltouchc.jpg)
+
+mount BLTOUCH download: https://www.thingiverse.com/thing:3584158
