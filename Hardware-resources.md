@@ -12,7 +12,7 @@ Temp sens   | 	3	 |  100K NTC (thermal resistance)
 SWD   | 	1	 | STlinkV2
 Serial port chip   | 	CH340G	 | 
 stepper driver   |  6*(TMC2209/TMC2208/A4988)	 | Modular, replaceable,uart for TMC2209 sensorless endstop
-Input   | 	9~35V 20A max	 | power both the board and the Raspberry Pi
+Input   | 	9~28V 20A max	 | power both the board and the Raspberry Pi
 heater Output   | 	15Amax	 | 
 MCU   | 	stm32	 |  
 LCD   | 	Graphic128*64/CrealityLCD128*64/HDMI	 | 
