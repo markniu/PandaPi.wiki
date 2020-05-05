@@ -2,12 +2,17 @@
 
 board V1.0
 
-![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/connector.jpg)
+<img width="550"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/connector.jpg"/> 
+
+
 board V2.0
 
-![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/44915.jpg)
+<img width="550"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/44915.jpg"/> 
+
+
 board V2.5
-![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/504185717.jpg)
+
+<img width="900"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/504185717.jpg"/> 
 
 
 ## 1. configure dirver :
