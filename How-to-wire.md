@@ -6,6 +6,9 @@ board V1.0
 board V2.0
 
 ![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/44915.jpg)
+board V2.5
+![connectors](https://raw.githubusercontent.com/markniu/doc_test/master/imges/504185717.jpg)
+
 
 ## 1. configure dirver :
 ![dirvers](https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg)
