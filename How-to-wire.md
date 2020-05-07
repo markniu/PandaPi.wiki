@@ -16,7 +16,10 @@ board V2.5
 
 
 ## 1. configure dirver :
-![dirvers](https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg)
+
+<img width="600"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg"/> 
+
+<img width="1200"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/173453.jpg"/> 
 
 ## 2. connect to LCD128*64:
 support 2 type of LCD128*64: 
