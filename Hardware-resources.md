@@ -1,4 +1,11 @@
+### Hardware    
+1. ####  Support mixed use of 3V-24V fans
+2. ####  optocoupler for bed proximity sensor
+3. ####  Low temperature mosfet at high current heating.
+4. ####  autorecovery fuses and isolation components for over-current and reverse polarity protection for board,drivers,raspberry pi.
+5. ####  no wiring for TMC driver sensorless homing and uart mode.
 
+![board diagram](https://raw.githubusercontent.com/markniu/doc_test/master/imges/504185717.jpg)  
 ![board diagram](https://raw.githubusercontent.com/markniu/doc_test/master/imges/44915.jpg)  
 ![board diagram](https://raw.githubusercontent.com/markniu/doc_test/master/imges/pandapi_gpio.jpg) 
 * ## Hardware resources v1.0 
@@ -16,7 +23,7 @@ Input   | 	9~28V 20A max	 | power both the board and the Raspberry Pi
 heater Output   | 	15Amax	 | 
 MCU   | 	stm32	 |  
 LCD   | 	Graphic128*64/CrealityLCD128*64/HDMI	 | 
-on board FAN   | 	silent 24V self auto controlled	 | 
+on board FAN   | 	Support mixed use of 3V-24V fans	 | 
 Spacer screw   | 	Nylon spacer screw	 | 
 filament detect pin    | 	  reuse the SWD pin   | 	
 Bed leveling    | 	  BLtouch  | 	support wild range voltage 5V~36V Inductive sensor NPN, since it have optocoupler.
