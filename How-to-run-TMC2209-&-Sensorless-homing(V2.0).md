@@ -1,4 +1,4 @@
-## Wiring 
+* ## Wiring 
  [BIGTREETECH TMC2209 driver](https://github.com/bigtreetech/TMC2209-V1.1/blob/master/manual/TMC2209-V1.1-manual.pdf)
 
  [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
@@ -6,7 +6,13 @@
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg) 
 
-the address setting is in the Configuration_adv.h
+
+* ## set jumpers for uart and address of TMC2209, and then plug in TMC2209 and sensorless homing pin(DIAG pin)
+
+![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
+
+* ## Configure TMC2209 for Marlin2.0.x
+1.the address setting is in the Configuration_adv.h
 ```c
   /**
    * Four TMC2209 drivers can use the same HW/SW serial port with hardware configured addresses.
@@ -30,15 +36,7 @@ the address setting is in the Configuration_adv.h
   #define Z4_SLAVE_ADDRESS 0
   #define E0_SLAVE_ADDRESS 3
 ```
-
-
-**plug in TMC2209 and sensorless homing pin(DIAG pin)**
-
-![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
-
-## Configure TMC2209 for Marlin2.0.x
-
-1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "Configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
+2. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "Configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
 
 before:
 ```c
@@ -50,12 +48,12 @@ after:
 #define X_DRIVER_TYPE  TMC2209  
 #define Y_DRIVER_TYPE  TMC2209 
 ```
-2. make sure the baudrate to 115200
+3. make sure the baudrate to 115200
 
 ```c
 #define BAUDRATE 115200
 ```
-3. Open the sensorless homing in Configuration_adv.h
+4. Open the sensorless homing in Configuration_adv.h
 
 before:
 ```c
