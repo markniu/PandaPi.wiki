@@ -11,7 +11,7 @@
 
 1. For **sensorless homing**, you must plug in the DIAG pin which is connected to the limit endstop pin directly in PCB.
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
-2. If you use limit endstop instead of sensorless homing, the DIAG pin is not used,and not allowed to plug in,so you can belt it or cut off that pin
+2. If you use limit endstop instead of sensorless homing, the DIAG pin is not used,and not allowed to plug in,so you can bend it like the following or cut off the DIAG pin on the driver.
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg) 
 
 * ## Configure TMC2209 for Marlin2.0.x
