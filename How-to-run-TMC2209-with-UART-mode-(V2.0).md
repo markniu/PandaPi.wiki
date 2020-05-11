@@ -7,9 +7,12 @@
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/410105910.jpg) 
 
 
-* ## set jumpers for uart and address of TMC2209, and then plug in TMC2209 and sensorless homing pin(DIAG pin)
+* ## set jumpers for uart and address of TMC2209, and then plug in TMC2209  
 
+1. for **sensorless homing**, you must plug in the DIAG pin which is connected to the limit endstop pin directly in PCB.
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
+2. if you use limit endstop instead of sensorless homing, the DIAG pin is not used,and not allowed to plug in,so you can belt it or cut off that pin
+![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg) 
 
 * ## Configure TMC2209 for Marlin2.0.x
 1.the address setting is in the Configuration_adv.h
