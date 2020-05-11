@@ -30,48 +30,12 @@ the address setting is in the Configuration_adv.h
   #define Z4_SLAVE_ADDRESS 0
   #define E0_SLAVE_ADDRESS 3
 ```
-## 1. **Connect Uart Tx pin**
-
-![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/uart.jpg) 
 
 
-## 2. **sensorless pin**
-
-**disconnect sensorless homing pin**, if use X/Y endstops, please following this steps to disconnect sensorless homing pin
-
-![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg)
-
-**connect sensorless homing pin**
+**plug in TMC2209 and sensorless homing pin(DIAG pin)**
 
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/sensorless.jpg) 
 
-
-## Configure TMC2209 for Marlin1.9
-
-1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "Configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
-
-before:
-```c
-#define TMC2209_SENSORLESS_HOMING  0 
-#define X_DRIVER_TYPE  A4988 
-#define Y_DRIVER_TYPE  A4988 
-```
-after:
-```c
-#define TMC2209_SENSORLESS_HOMING  1 
-#define X_DRIVER_TYPE  TMC2209  
-#define Y_DRIVER_TYPE  TMC2209 
-```
-2. change baudrate to 9600
-
-before:
-```c
-#define BAUDRATE 115200
-```
-after:
-```c
-#define BAUDRATE 9600
-```
 ## Configure TMC2209 for Marlin2.0.x
 
 1. [Edit ](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code) the "Configuration.h", open the sensorless homing and X/Y driver type to TMC2209.
