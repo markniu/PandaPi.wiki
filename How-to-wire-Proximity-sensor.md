@@ -6,3 +6,4 @@ support wild range voltage 5V~36V Inductive sensor NPN, since it have optocouple
 
 
 
+t
