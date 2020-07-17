@@ -1,6 +1,6 @@
 For example, if you want plug the E0 motor line to the E2 connector on the board.
 
-just switch the pins of E0 and E2 driver in pins_PANDA_PI.h
+just switch the driver pins of E0 and E2 in pins_PANDA_PI.h
 
 before:
 ```c
