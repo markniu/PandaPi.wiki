@@ -20,6 +20,9 @@
 2. If you use limit endstop instead of sensorless homing, the DIAG pin is not used,and not allowed to plug in,so you can bend it like the following or cut off the DIAG pin on the driver.
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/not_sensorless_home.jpg) 
 
+3.If you use TMC2209 v3.0 from Fysect. To make UART working you must mod your driver. Cut one wire and remove two jumpers. Then solder. Take a look at pictures<img width="450" src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/fys2209.jpg"/>
+
+
 * ## Configure TMC2209 for Marlin2.0.x
 1.the address setting is in the Configuration_adv.h
 ```c
