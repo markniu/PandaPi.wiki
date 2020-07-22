@@ -1,7 +1,17 @@
 
+### PandaPI V2.0
 ![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/runout15151.jpg)
+
+
 ![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/runout2.jpg)
 
+### PandaPI V2.5
+![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/runout.jpg)
+
+### Run out sensor Pin:
+Channel 0, Pin C (DEBUG_SCL PA14 in schematic)
+
+Channel 1, Pin D (DEBUG_SDA PA13 in schematic)
 
 make sure the "FILAMENT_RUNOUT_SENSOR" and "NOZZLE_PARK_FEATURE" are enabled in configuration.h
 ```c
