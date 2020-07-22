@@ -25,3 +25,5 @@ make sure the "ADVANCED_PAUSE_FEATURE" is enabled in configuration_adv.h
 ```c
 #define ADVANCED_PAUSE_FEATURE
 ```
+
+If you want to debug and find more, you can search "FILAMENT_RUNOUT_SENSOR" in the temperature.cpp and "poll_runout_pins" in the runout.h.
