@@ -39,7 +39,7 @@ you can see all the marlin source code are here.
 
 then run "make" to compile
 
-`make `
+`make clean;make `
 
 ### 2 kill pi_marlin:
 
