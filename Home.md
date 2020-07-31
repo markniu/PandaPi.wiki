@@ -8,6 +8,8 @@
 
 * [How to Edit Marlin code](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code)
 
+* [How to Edit Marlin code with your own config](https://github.com/markniu/PandaPi/wiki/How-to-setup-your-own-configuration)
+
 * [How to Find Raspberry IP](https://github.com/markniu/PandaPi/wiki/How-to-Find-Raspberry-IP)
 
 * [How to run OctoPrint](https://github.com/markniu/PandaPi/wiki/How-to-run-OctoPrint)
