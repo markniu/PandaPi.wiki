@@ -7,7 +7,9 @@ To switch to that branch on your Pi you have to login to it via ssh.
 Then do:
 
 `cd ~`
+
 `mv PandaPI PandaPI.old`
+
 `svn checkout  https://github.com/<USER>/PandaPi.git/branches/MK3 `
 
 You have to replace <USER> with your github username.
