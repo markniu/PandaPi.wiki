@@ -1,3 +1,7 @@
+#  WARNING !!! - If you do this you won't get updates from `https://github.com/markniu/PandaPi` anymore and have to merge changes manually  
+
+
+
 To setup you own machine you need to fork this repo and create a branch.   
 
 As an example if you want to use the PandaPi board for a Prusa MK3 you can create the branch `MK3`
