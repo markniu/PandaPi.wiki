@@ -1,8 +1,8 @@
 To setup you own machine you need to fork this repo and create a branch.   
 
-As an example if you want to use the PandaPi board for a Prusa MK3 you created the branch MK3
+As an example if you want to use the PandaPi board for a Prusa MK3 you can create the branch `MK3`
 
-To switch to that branch on your Pi you have to login to it.
+To switch to that branch on your Pi you have to login to it via ssh.
 
 Then do:
 
