@@ -16,7 +16,7 @@ Then do:
 
 `svn checkout  https://github.com/<USER>/PandaPi.git/branches/MK3 `
 
-You have to replace <USER> with your github username.
+You have to replace `<USER>` with your github username.
 
 To be sure go to
 `<IP OF YOUR PI>:8181`
