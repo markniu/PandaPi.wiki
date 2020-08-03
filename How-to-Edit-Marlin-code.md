@@ -41,7 +41,7 @@ then run "make" to compile
 
 `make clean;make `
 
-by the way,you can download the source code from github,and copy the pandapi folder to the U drive,plug to raspberry Pi and then login into the SSH and cd to the pandapi folder in the U drvie.
+by the way,you can download the source code from github,and copy the pandapi folder to the U drive,plug it to raspberry Pi and then run make command in the pandapi folder.
 
 ### 2 kill pi_marlin:
 
