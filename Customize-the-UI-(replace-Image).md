@@ -15,6 +15,7 @@ For example, if you want to replace the logo image, just replace the 0.Logo.bmp(
 
 * Copy the folder DWIN_SET which contained your newest 32.icl to TF card;
 
+*   Insert the TF card into the card socket (back side of the screen) ,and then power on the screen. Wait for the blue screen and appear on the first line of the screen “SD Card Process... END !” it’s may take 1-2minutes. Turn off the power and unplug out the TF card, re-power the screen Wait for the boot screen.
+
 <img width="550"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/dwinlcd.jpg"/> 
 
-*   Insert the TF card into the card socket (back side of the screen) ,and then power on the screen. Wait for the blue screen and appear on the first line of the screen “SD Card Process... END !” it’s may take 1-2minutes. Turn off the power and unplug out the TF card, re-power the screen Wait for the boot screen.
