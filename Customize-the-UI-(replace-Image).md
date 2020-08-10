@@ -1,4 +1,4 @@
-For example, if you want to replace the logo image, just replace the 0.Logo.bmp(in the DWIN_SET) as your own. And then following the steps to generate and upload the ICL file.
+For example, if you want to replace the logo image, just replace the 0.Logo.bmp(in the DWIN_SET) as your own. And then following the steps to generate and upload the ICL file.please download the LCD source file and tools here:https://github.com/markniu/Panda_LCD800480D
 1. Run DgusToolV7.616.exe;
 2. Setting-->DGUS；
 3. Select the ICL Tool-->Select Directory-->select the image directory e.g.DWIN_SET；
