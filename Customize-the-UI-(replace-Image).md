@@ -6,10 +6,10 @@ For example, if you want to replace the logo image, just replace the 0.Logo.bmp(
 
 <img width="550"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/dwin.jpg"/> 
 
-5. Uploade screen Image to screen
+5. Upload screen Image to screen
 * Step 1：Format the TF card and copy files run windows command system as administrator, then enter：
 
-`format g:/fs:fat32/a:4096/q`
+`format/q g:/fs:fat32/a:4096`
 
  Note: g is the drive letter of your TF card ，and the card size must be 1-16G.
 
