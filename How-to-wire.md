@@ -44,9 +44,9 @@ The notch connectors on this LCD panel are reversed. Cut the notches on the cabl
 name | 24V | 3V-20v |  | gcode control  |
 --- | --- | --- | --- | --- 
 FAN0 | 	Fan0a | Fan0b | hotend | it will be opened automatically if the temperature of Hotend0 is higher than 60°C.
-FAN1 |  Fan1a | Fan1b | model cooler | M106: Set Fan Speed 0~255, E.g "M106 S255"
+FAN1 |  Fan1a | Fan1b | model cooler | M106: Set Fan Speed 0~255, E.g "M106 T0 S255"
 FAN2 | 	Fan2a | Fan2b | for motor driver | it will be opened automatically if the driver is working.
-FAN3 | 	Fan3a | Fan3b | model cooler | M106: Set Fan Speed 0~255,M107: Fan Off.
+FAN3 | 	Fan3a | Fan3b | model cooler | M106: Set Fan Speed 0~255,M107: Fan Off. E.g "M106 T1 S255"
 
    Because the MCU control all the Fans and heaters,and it can not be changed by the marlin code. if you want to re-define them the best way is to re-splice the fan connectors.
 
