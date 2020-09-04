@@ -1,9 +1,5 @@
 ##                         Board connector view
 
-board V1.0
-
-<img width="550"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/connector.jpg"/> 
-
 
 board V2.0
 
@@ -14,6 +10,8 @@ board V2.5
 
 <img width="900"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/504185717.jpg"/> 
 
+Thanks @Johnny Johnsen he draw this 3D wiring
+<img width="900"  src="https://raw.githubusercontent.com/markniu/doc_test/master/imges/wiring3d.jpg"/> 
 
 ## 1. configure dirver :
 
