@@ -6,18 +6,7 @@
 3Pin | 	Brown(GND) , Red(5V) , Orange(control signal) | 5V , G(GND) , S(control signal)
 2Pin | 	Black(GND) , White(Zmin) |  G(GND) , Zmin
 
-![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/104048.jpg)
-![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/bltouch1.jpg)
-### Rearrange the position of BLTOUCH(Brown(GND), Red(5V)) cables for board V1.0.
-you can rearrange the position of cables by tweezers or cutter like in the picture.
-![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/BLrearrange.jpg)
-
-
-## note:
-Because the GPIO of the Raspberry Pi is 3.3V,so need to set the BLTOUCH in 3.3v logic mode.
-* **BLTOUCH2.X**:
-
-![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/BLv2.jpg)
+![](https://raw.githubusercontent.com/markniu/doc_test/master/imges/25_bltouch.jpg)
 
 * **BLTOUCH3.X**:
 
