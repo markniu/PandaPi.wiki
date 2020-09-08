@@ -1,3 +1,5 @@
+### There are two ways to compile marlin:
+
 # Edit and compile with Browser
 **1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone. here my PI's IP address is 192.168.1.13**
 
