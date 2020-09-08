@@ -1,5 +1,5 @@
 # Edit and compile with Browser
-**1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone.**
+**1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone. here my PI's IP address is 192.168.1.13 **
 
 ![Opensource](https://raw.githubusercontent.com/markniu/doc_test/master/imges/090238.jpg)
 
