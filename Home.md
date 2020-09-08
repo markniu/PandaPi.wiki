@@ -4,7 +4,7 @@
 
 2.   [Search IP address of PI](https://github.com/markniu/PandaPi/wiki/How-to-Find-Raspberry-IP)
 
-3.   [Edit Marlin code configure(optional)](https://github.com/markniu/PandaPi/wiki/How-to-Edit-Marlin-code)
+3.   [Configure Marlin code(optional)](https://github.com/markniu/PandaPi/wiki/How-to-configure-Marlin-code)
 
 4.   [Wiring](https://github.com/markniu/PandaPi/wiki/How-to-wire)
 
