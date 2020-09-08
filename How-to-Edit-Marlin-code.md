@@ -1,7 +1,7 @@
 # Edit and compile with Browser
 **1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone.**
 
-![Opensource](https://raw.githubusercontent.com/markniu/doc_test/master/imges/ed24.jpg)
+![Opensource](https://raw.githubusercontent.com/markniu/doc_test/master/imges/090238.jpg)
 
 **2. Update source.**
   Update to the newest marlin source code from pandapi github,this update will overwirte the local files,and the old files will be backuped up.
@@ -9,7 +9,6 @@
 **3. Save changes.**
   If you changed the source code e.g Configuration.h,you need to save it.
 
-![Opensource](https://raw.githubusercontent.com/markniu/doc_test/master/imges/ed24.jpg)
 
 **4. Compile.**
   the raspberryPi will compile the souce code and return status information that will be displayed on a console dialog.
