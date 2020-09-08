@@ -1,3 +1,5 @@
+the default configure of Marlin in the Pi IMG is for printer ender3,for other printers you may need to configure it.
+
 ### There are two ways to compile marlin:
 
 # Edit and compile with Browser
