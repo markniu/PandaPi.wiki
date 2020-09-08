@@ -33,7 +33,7 @@
 #define E2_ENABLE_PIN      0
 ```
 
-Pins for LCD12864 REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER**
+Pins for LCD12864 REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER
 
 ```c
 
@@ -48,8 +48,7 @@ Pins for LCD12864 REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER**
 
 ```
 
-For example, if you want plug the E0 motor line to the E2 connector on the board.
-
+For example, if you want to plug the E0 motor line to the E2 connector on the board.
 just switch the driver pins of E0 and E2 in pins_PANDA_PI.h
 
 before:
