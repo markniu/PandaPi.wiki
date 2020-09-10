@@ -83,6 +83,16 @@ after:
 you can also set the current or sensitive value of the sensorless homing on the screen.
 ![tmc2209](https://raw.githubusercontent.com/markniu/doc_test/master/imges/100226.jpg) 
 
+
+## FAQ：
+```c
+Testing X connection... Error: All LOW
+Recv: Testing Y connection... Error: All LOW
+Recv: Testing Z connection... Error: All LOW
+Recv: Testing E connection... Error: All LOW
+```
+The reason of this TMC Error message is that with write only access to TMC, and there is no RXD connection in the hardware. So that's normal.
+
 ### Have fun!
 
 [sensorless homing video](www.youtube.com/embed/cYs7UHoJdQk)
