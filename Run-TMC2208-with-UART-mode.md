@@ -1,5 +1,5 @@
 
-* ## For Pandapi V2.5
+
 ![tmc2208](https://raw.githubusercontent.com/markniu/doc_test/master/imges/tmc2208.jpg) 
 
 * ## Jumpers setting for uart and address of TMC2208
@@ -28,11 +28,9 @@ after:
 ```c
 #define BAUDRATE 115200
 ```
-note: there is only one tx line and no address for tmc2208,so we can not set the motors current in different value.that's means the current value of all the motors are setted in the same value as the last motor's value, here the last motor is E0.
-
 ##  click"Save this file" and "Verify", and then "Run"
 
-
+note: there is only one tx line and no address for tmc2208,so we can not set the motors current in different value.that's means the current value of all the motors are setted in the same value as the last motor's value, here the last motor is E0.
 
 
 ### Have fun!
