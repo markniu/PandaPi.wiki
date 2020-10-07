@@ -14,3 +14,18 @@ Recv: x_min: open
 Recv: y_min: open
 Recv: z_min: TRIGGERED
 ```
+
+### TMC Error message:
+
+```c
+Testing X connection... Error: All LOW
+Recv: Testing Y connection... Error: All LOW
+Recv: Testing Z connection... Error: All LOW
+Recv: Testing E connection... Error: All LOW
+```
+The reason of this TMC Error message is that with write only access to TMC, and there is no RXD connection in the hardware. So that's normal.
+https://github.com/markniu/PandaPi/wiki/How-to-run-TMC2209-with-UART-mode-(V2.0-2.5)
+
+
+
+
