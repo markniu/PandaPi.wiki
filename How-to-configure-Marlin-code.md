@@ -53,6 +53,7 @@ by the way,you can download the source code from github,and copy the pandapi fol
 password of sudo is raspberry
 
 ### 3. copy the pi_marlin to boot up folder
+` sudo chmod 777 pi_marlin `
 
 `cp pi_marlin /home/pi`
 
