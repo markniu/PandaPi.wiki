@@ -14,6 +14,12 @@ Recv: x_min: open
 Recv: y_min: open
 Recv: z_min: TRIGGERED
 ```
+3.Endstops falsely trigger due to noise,
+
+enable the noise threshold in Configuration.h
+
+`#define ENDSTOP_NOISE_THRESHOLD 2`
+
 
 ### TMC Error message:
 
