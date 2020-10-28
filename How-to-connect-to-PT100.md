@@ -11,3 +11,5 @@ Just connect 6 lines between the MAX31865 module and the EXP1 connector, and sol
 #define MAX31856_PANDAPI  
 
 ```
+
+note: please keep one eye on the hotend before you have test it ok and stable.
