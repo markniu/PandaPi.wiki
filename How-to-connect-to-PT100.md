@@ -1,0 +1,14 @@
+
+1. connection:
+
+you need to connect 6 lines between the EXP1 connector and the Max3186 module, and solder 1 one the board which is control signal line of mosfet for the hotend0.
+But also remember to unplug the old temperature sensor on the T0 connector.
+![pt100](https://raw.githubusercontent.com/markniu/doc_test/master/imges/PT100line.jpg) 
+
+
+2. enable the max31856 in configuration.h
+
+```c
+#define MAX31856_PANDAPI  
+
+```
