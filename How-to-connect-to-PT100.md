@@ -8,8 +8,14 @@ Just connect 6 lines between the MAX31865 module and the EXP1 connector, and sol
 2. enable the max31856 in configuration.h
 
 ```c
+
 #define MAX31856_PANDAPI  
 
 ```
+if you want to use other GPIO for the max31856,you can edit the pins in file pins_PANDA_PI.h.
+
+testing video:https://youtu.be/LhGSKaXKsbw
+
+
 
 note: please keep one eye on the hotend before you have test it ok and stable.
