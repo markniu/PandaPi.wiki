@@ -32,6 +32,17 @@ Recv: Testing E connection... Error: All LOW
 The reason of this TMC Error message is that with write only access to TMC, and there is no RXD connection in the hardware. So that's normal.
 https://github.com/markniu/PandaPi/wiki/How-to-run-TMC2209-with-UART-mode-(V2.0-2.5)
 
+### LCD12864 blank，but can be connected from octopi.
+please check the LCD type in the configureation.h,if you use LCD12864 please disable the touch LCD by add "//"before the  DGUS_LCD_UI_PANDAPI as following
+```c
+//#define DGUS_LCD_UI_PANDAPI
+```
+
+
+
+
+
+
 
 
 
