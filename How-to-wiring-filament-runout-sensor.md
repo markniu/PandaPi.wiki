@@ -13,6 +13,8 @@ Channel 0, Pin C (DEBUG_SCL PA14 in schematic)
 
 Channel 1, Pin D (DEBUG_SDA PA13 in schematic)
 
+Gnd, Pin G
+
 make sure the "FILAMENT_RUNOUT_SENSOR" and "NOZZLE_PARK_FEATURE" are enabled in configuration.h
 ```c
 #define FILAMENT_RUNOUT_SENSOR
