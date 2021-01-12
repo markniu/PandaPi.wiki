@@ -37,5 +37,7 @@ For most WiFi networks, you'll edit the section that looks like this:
 
 enter your WiFi network ssid (your network's "name") and the password in the indicated places. Note that the ssid and password are case sensitive. (A common problem when cutting and pasting this information is accidentally including leading or trailing spaces which are not part of the SSID or password.) For a network named JoesWiFi with a password of 12345, it should look like one above.
 
+## 3. Default password
 
+the default login for SSH or Octopi is `pi` with password `raspberry`
 
