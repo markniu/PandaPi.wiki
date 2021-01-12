@@ -37,7 +37,14 @@ For most WiFi networks, you'll edit the section that looks like this:
 
 enter your WiFi network ssid (your network's "name") and the password in the indicated places. Note that the ssid and password are case sensitive. (A common problem when cutting and pasting this information is accidentally including leading or trailing spaces which are not part of the SSID or password.) For a network named JoesWiFi with a password of 12345, it should look like one above.
 
-## 3. Default password
+## 4. Default password
 
-the default login for SSH or Octopi is `pi` with password `raspberry`
+the default login for SSH, Octopi or Share folder is `pi` with password `raspberry`
+
+## 5. Shared folder of Pi (only 2021 later imag)
+To connect to your Shared folder on PI from Windows, begin by opening up the “File Explorer“.
+
+`\\192.168.xx.xxx\`
+
+ the marlin source code folder `\\192.168.xx.xxx\pi\PandaPI\Marlin2.x\pandapi`
 
