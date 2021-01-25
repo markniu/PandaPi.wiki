@@ -31,6 +31,6 @@ https://github.com/freemed/tty0tty
 ### 7.configure auto mount USB stick
 https://raspberrypi.stackexchange.com/questions/66169/auto-mount-usb-stick-on-plug-in-without-uuid
 
-End, good luck! ：）
+End, good luck! :)
 
 
