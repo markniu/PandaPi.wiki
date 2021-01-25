@@ -4,11 +4,15 @@ https://www.instructables.com/64bit-RT-Kernel-Compilation-for-Raspberry-Pi-4B-/
 ### 2,  install tty0tty driver:
 https://github.com/freemed/tty0tty
 
-### 3, download the marlin compile tools to folder:
-/home/pi/phtml/html
+### 3, download the marlin compile&configure tools 
+`cd /home/pi/phtml/ `
 
-### 4,download marlin source code to folder:
-/home/pi/PandaPI/Marlin2.x
+`svn co https://github.com/markniu/doc_test.git/trunk/imges/html`
+
+### 4,download marlin source code  
+`cd /home/pi/PandaPI/ `
+
+`svn co https://github.com/markniu/PandaPi.git/trunk/Marlin2.x`
 
 ### 5,install pi_marlin
 `cd /home/pi/PandaPI/Marlin2.x/pandapi/ `
