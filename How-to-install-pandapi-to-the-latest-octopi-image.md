@@ -17,7 +17,7 @@ https://github.com/freemed/tty0tty
 ### 5,install pi_marlin
 `cd /home/pi/PandaPI/Marlin2.x/pandapi/ `
 
-`make`
+`make clean;make -j4`
 
 `sudo chmod 777  pi_marlin `
 
