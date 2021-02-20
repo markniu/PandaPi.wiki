@@ -5,7 +5,7 @@ the default configure of Marlin in the Pi IMG is for printer ender3,for other pr
 # Edit and compile with Browser
 **1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone. here my PI's IP address is 192.168.1.13**
 
-![Opensource](https://raw.githubusercontent.com/markniu/doc_test/master/imges/090238.jpg)
+![Opensource](https://gitee.com/luojin/bob_robot/raw/master/imges/090238.jpg)
 
 **2. Save changes.**
   If you changed the source code e.g Configuration.h,you need to save it.

@@ -2,7 +2,7 @@ Here are 2 way about how to install HDMI LCD screen:
 
 # 1. Desktop
 
-![board diagram](https://raw.githubusercontent.com/markniu/doc_test/master/imges/tyyy.jpg)
+![board diagram](https://gitee.com/luojin/bob_robot/raw/master/imges/tyyy.jpg)
 
 
 **1. install desktop on raspberry pi**
