@@ -4,11 +4,59 @@ The official installation of Klipper:
 
 [https://www.klipper3d.org/Installation.html](https://www.klipper3d.org/Installation.html)
 
+## Prepping an OS image
+Start by installing OctoPi on the Raspberry Pi computer. Use OctoPi v0.17.0 or later - see the octopi releases for release information. One should verify that OctoPi boots and that the OctoPrint web server works. After connecting to the OctoPrint web page, follow the prompt to upgrade OctoPrint to v1.4.2 or later.
 
-wiring:
+After installing OctoPi and upgrading OctoPrint, it will be necessary to ssh into the target machine to run a handful of system commands. If using a Linux or MacOS desktop, then the “ssh” software should already be installed on the desktop. There are free ssh clients available for other desktops (eg, PuTTY). Use the ssh utility to connect to the Raspberry Pi (ssh pi@octopi – password is “raspberry”) and run the following commands:
+```c
+git clone https://github.com/KevinOConnor/klipper
+./klipper/scripts/install-octopi.sh
+```
+The above will download Klipper, install some system dependencies, setup Klipper to run at system startup, and start the Klipper host software. It will require an internet connection and it may take a few minutes to complete.
 
+## Building and flashing the micro-controller
 
-configure file printer.cfg:
+To compile the micro-controller code, start by running these commands on the Raspberry Pi:
+```c
+cd ~/klipper/
+make menuconfig
+```
+Select the appropriate micro-controller and review any other options provided. 
+![menuconfig](https://gitee.com/luojin/bob_robot/raw/master/imges/V28/220111948.jpg)  
+Once configured, run:
+
+`make`
+
+after running "make", copy the generated "out/klipper.bin" file to your PC.
+
+### flashing the micro-controller
+ Connect to board with stlinkV2 .
+![](https://gitee.com/luojin/bob_robot/raw/master/imges/flash1.jpg)
+
+ Install flash tool [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html)
+
+Connect STLinkV2 to PC,Start to flash klipper.bin to the MCU.
+
+![](https://gitee.com/luojin/bob_robot/raw/master/imges/flash.jpg)
+
+## Configuring OctoPrint to use Klipper
+The OctoPrint web server needs to be configured to communicate with the Klipper host software. Using a web browser, login to the OctoPrint web page and then configure the following items:
+
+Navigate to the Settings tab (the wrench icon at the top of the page). Under “Serial Connection” in “Additional serial ports” add “/tmp/printer”. Then click “Save”.
+
+Enter the Settings tab again and under “Serial Connection” change the “Serial Port” setting to “/tmp/printer”.
+
+In the Settings tab, navigate to the “Behavior” sub-tab and select the “Cancel any ongoing prints but stay connected to the printer” option. Click “Save”.
+
+From the main page, under the “Connection” section (at the top left of the page) make sure the “Serial Port” is set to “/tmp/printer” and click “Connect”. (If “/tmp/printer” is not an available selection then try reloading the page.)
+
+Once connected, navigate to the “Terminal” tab and type “status” (without the quotes) into the command entry box and click “Send”. The terminal window will likely report there is an error opening the config file - that means OctoPrint is successfully communicating with Klipper. Proceed to the next section.
+
+## Configuring Klipper
+
+`nano ~/printer.cfg`
+copy the following to the printer.cfg.
+
 ```c
 [stepper_x]
 step_pin: PB8
@@ -89,9 +137,19 @@ max_accel: 3000
 max_z_velocity: 5
 max_z_accel: 100`
 ```
+After creating and editing the file it will be necessary to issue a “restart” command in the OctoPrint web terminal to load the config. A “status” command will report the printer is ready if the Klipper config file is successfully read and the micro-controller is successfully found and configured. It is not unusual to have configuration errors during the initial setup - update the printer config file and issue “restart” until “status” reports the printer is ready.
+
+Klipper reports error messages via the OctoPrint terminal tab. The “status” command can be used to re-report error messages. The default Klipper startup script also places a log in /tmp/klippy.log which provides more detailed information.
+
+In addition to common g-code commands, Klipper supports a few extended commands - “status” and “restart” are examples of these commands. Use the “help” command to get a list of other extended commands.
+
+After Klipper reports that the printer is ready go on to the config check document to perform some basic checks on the pin definitions in the config file.
+
+wiring:
 
 
-Flash firmware:
+
+
 
 not finished
 
