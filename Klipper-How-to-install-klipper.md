@@ -29,7 +29,7 @@ Once configured, run:
 
 after running "make", copy the generated "out/klipper.bin" file to your PC.
 
-### flashing the micro-controller
+### Flashing the micro-controller
  Connect to board with stlinkV2 .
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg)
 
