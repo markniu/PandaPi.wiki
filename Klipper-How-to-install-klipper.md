@@ -198,13 +198,14 @@ In addition to common g-code commands, Klipper supports a few extended commands 
 
 After Klipper reports that the printer is ready go on to the config check document to perform some basic checks on the pin definitions in the config file.
 
-wiring:
+## Wiring:
+  put the jumpers on the H4 to Klipper printing mode.
 
 
 
 
 
-not finished
+
 
 
 
