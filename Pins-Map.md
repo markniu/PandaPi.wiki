@@ -1,6 +1,6 @@
 
 
-<img width="450"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/pinmap.jpg"/>
+<img width="450"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/pinmap.jpg"/>
 
 ### pins_PANDA_PI.h
 ```c

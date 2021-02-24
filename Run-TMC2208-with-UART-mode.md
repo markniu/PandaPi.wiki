@@ -1,6 +1,6 @@
 
 
-![tmc2208](https://gitee.com/luojin/bob_robot/raw/master/imges/tmc2208.jpg) 
+![tmc2208](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/tmc2208.jpg) 
 
 * ## Jumpers setting for uart and address of TMC2208
 In TMC2208 UART mode, plugin jumpers on MS1/MS2, and keep MS3 no jumper.

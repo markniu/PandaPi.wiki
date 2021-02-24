@@ -1,12 +1,12 @@
 
 ### PandaPI V2.0
-![](https://gitee.com/luojin/bob_robot/raw/master/imges/runout15151.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/runout15151.jpg)
 
 
-![](https://gitee.com/luojin/bob_robot/raw/master/imges/runout2.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/runout2.jpg)
 
 ### PandaPI V2.5
-![](https://gitee.com/luojin/bob_robot/raw/master/imges/runout.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/runout.jpg)
 
 ### Run out sensor Pin:
 Channel 0, Pin C (DEBUG_SCL PA14 in schematic)

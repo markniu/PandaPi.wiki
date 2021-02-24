@@ -4,7 +4,7 @@
 
 2. Disconnect the UART control TX pin by unplugging out the jumper on the TX pin as shown in the yellow box.
 
-![tmc2208](https://gitee.com/luojin/bob_robot/raw/master/imges/standalone.jpg) 
+![tmc2208](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/standalone.jpg) 
 
 in Standalone mode, you can set the current by adjusting the voltage with the potentiometer.
 

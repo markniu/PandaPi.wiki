@@ -3,4 +3,4 @@
 other settings are the same as normal.
 
 how to change the serial setting and run:
-![octo setting](https://gitee.com/luojin/bob_robot/raw/master/imges/octoprint.png)
+![octo setting](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/octoprint.png)

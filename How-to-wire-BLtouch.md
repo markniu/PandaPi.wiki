@@ -6,7 +6,7 @@
 3Pin | 	Brown(GND) , Red(5V) , Orange(control signal) | 5V , G(GND) , S(control signal)
 2Pin | 	Black(GND) , White(Zmin) |  G(GND) , Zmin
 
-![](https://gitee.com/luojin/bob_robot/raw/master/imges/25_bltouch.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/25_bltouch.jpg)
 
 * **BLTOUCH3.X**:
 
@@ -26,6 +26,6 @@ after:
 ```
 ## Calibrating BLTouch from LCD display controls (Marlin1.x)
 
-![](https://gitee.com/luojin/bob_robot/raw/master/imges/bltouchc.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/bltouchc.jpg)
 
 mount BLTOUCH download: https://www.thingiverse.com/thing:3584158

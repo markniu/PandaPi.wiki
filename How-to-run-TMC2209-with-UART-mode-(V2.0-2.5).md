@@ -4,23 +4,23 @@
  [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 
 * ## Attaching the TMC2209 to raspberrypi UART
-![tmc2209](https://gitee.com/luojin/bob_robot/raw/master/imges/526105252.jpg) 
+![tmc2209](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/526105252.jpg) 
 
 * ## For Pandapi V2.0
 
-![tmc2209](https://gitee.com/luojin/bob_robot/raw/master/imges/410105910.jpg) 
+![tmc2209](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/410105910.jpg) 
 
 * ## For Pandapi V2.5
-![tmc2209](https://gitee.com/luojin/bob_robot/raw/master/imges/173453.jpg) 
+![tmc2209](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/173453.jpg) 
 
 * ## Jumpers setting for uart and address of TMC2209, and then plug in TMC2209  
 
 1. For **sensorless homing**, you must plug in the DIAG pin which is connected to the limit endstop pin directly in PCB.
-![tmc2209](https://gitee.com/luojin/bob_robot/raw/master/imges/sensorless.jpg) 
+![tmc2209](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/sensorless.jpg) 
 2. If you use limit endstop instead of sensorless homing, the DIAG pin is not used,and not allowed to plug in,so you can bend it like the following or cut off the DIAG pin on the driver.
-![tmc2209](https://gitee.com/luojin/bob_robot/raw/master/imges/not_sensorless_home.jpg) 
+![tmc2209](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/not_sensorless_home.jpg) 
 
-3.If you use TMC2209 v3.0 from Fysect. To make UART working you must mod your driver. Cut one wire and remove two jumpers. Then solder. Take a look at pictures<img width="450" src="https://gitee.com/luojin/bob_robot/raw/master/imges/fys2209.jpg"/>
+3.If you use TMC2209 v3.0 from Fysect. To make UART working you must mod your driver. Cut one wire and remove two jumpers. Then solder. Take a look at pictures<img width="450" src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/fys2209.jpg"/>
 
 
 * ## Configure TMC2209 for Marlin2.0.x
@@ -79,7 +79,7 @@ after:
 ##  click"Save this file" and "Verify", and then "Run"
 
 you can also set the current or sensitive value of the sensorless homing on the screen.
-![tmc2209](https://gitee.com/luojin/bob_robot/raw/master/imges/100226.jpg) 
+![tmc2209](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/100226.jpg) 
 
 
 ## FAQ：

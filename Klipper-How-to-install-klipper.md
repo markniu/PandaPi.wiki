@@ -22,7 +22,7 @@ cd ~/klipper/
 make menuconfig
 ```
 Select the appropriate micro-controller and review any other options provided. 
-![menuconfig](https://gitee.com/luojin/bob_robot/raw/master/imges/V28/220111948.jpg)  
+![menuconfig](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/220111948.jpg)  
 Once configured, run:
 
 `make`
@@ -31,13 +31,13 @@ after running "make", copy the generated "out/klipper.bin" file to your PC.
 
 ### flashing the micro-controller
  Connect to board with stlinkV2 .
-![](https://gitee.com/luojin/bob_robot/raw/master/imges/flash1.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg)
 
  Install flash tool [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html)
 
 Connect STLinkV2 to PC,Start to flash klipper.bin to the MCU.
 
-![](https://gitee.com/luojin/bob_robot/raw/master/imges/flash.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash.jpg)
 
 ## Configuring OctoPrint to use Klipper
 The OctoPrint web server needs to be configured to communicate with the Klipper host software. Using a web browser, login to the OctoPrint web page and then configure the following items:

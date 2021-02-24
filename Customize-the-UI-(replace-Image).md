@@ -4,7 +4,7 @@ For example, if you want to replace the logo image, just replace the 0.Logo.bmp(
 3. Select the ICL Tool-->Select Directory-->select the image directory e.g.DWIN_SET；
 4. Generate ICL--> Save as and replace the older “32.icl”
 
-<img width="550"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/dwin.jpg"/> 
+<img width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/dwin.jpg"/> 
 
 5. Upload screen Image to screen
 * Format the TF card and copy files run windows command system as administrator, then enter：
@@ -17,5 +17,5 @@ For example, if you want to replace the logo image, just replace the 0.Logo.bmp(
 
 *   Insert the TF card into the card socket (back side of the screen) ,and then power on the screen. Wait for the blue screen and appear on the first line of the screen “SD Card Process... END !” it’s may take 1-2minutes. Turn off the power and unplug out the TF card, re-power the screen Wait for the boot screen.
 
-<img width="550"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/dwinlcd.jpg"/> 
+<img width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/dwinlcd.jpg"/> 
 
