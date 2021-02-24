@@ -135,7 +135,7 @@ kinematics: cartesian
 max_velocity: 300
 max_accel: 3000
 max_z_velocity: 5
-max_z_accel: 100`
+max_z_accel: 100
 ```
 After creating and editing the file it will be necessary to issue a “restart” command in the OctoPrint web terminal to load the config. A “status” command will report the printer is ready if the Klipper config file is successfully read and the micro-controller is successfully found and configured. It is not unusual to have configuration errors during the initial setup - update the printer config file and issue “restart” until “status” reports the printer is ready.
 
