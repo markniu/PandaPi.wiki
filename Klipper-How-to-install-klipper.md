@@ -52,6 +52,59 @@ From the main page, under the “Connection” section (at the top left of the p
 
 Once connected, navigate to the “Terminal” tab and type “status” (without the quotes) into the command entry box and click “Send”. The terminal window will likely report there is an error opening the config file - that means OctoPrint is successfully communicating with Klipper. Proceed to the next section.
 
+## init the raspberry PI GPIO as float and input
+
+`pi@octopi:~$ nano /home/pi/gpio_pullup.py`
+
+And paste the following python code
+
+```c
+#import libraries
+import RPi.GPIO as GPIO
+import time
+#GPIO Basic initialization
+GPIO.setmode(GPIO.BCM)
+GPIO.setwarnings(False)
+
+#Initialize your pin
+
+GPIO.setup(1,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(2,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(3,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(4,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(5,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(6,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(7,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(8,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(9,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(10,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(11,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(12,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(13,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(16,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(17,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(18,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(19,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(20,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(21,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(22,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(23,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(24,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(25,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(26,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+GPIO.setup(27,GPIO.IN,pull_up_down=GPIO.PUD_UP)
+print "GPIO init"
+```
+
+add to boot up shell file
+
+ `pi@octopi:~$ nano /etc/rc.local`
+
+paste this line in the rc.local before the `exit 0`
+
+`python /home/pi/gpio_pullup.py`
+
+
 ## Configuring Klipper
 
 `nano ~/printer.cfg`
