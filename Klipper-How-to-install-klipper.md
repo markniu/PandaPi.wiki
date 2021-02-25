@@ -39,13 +39,15 @@ then you can see the klipper.bin in your computer, find the path from:Options-->
 
 ### Flashing the micro-controller
  Connect to board with stlinkV2 .
-![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg)
+
+<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg"/>
 
  Install flash tool [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html)
 
 Connect STLinkV2 to PC,Start to flash klipper.bin to the MCU.
 
-![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash.jpg)
+<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash.jpg"/>
+
 
 ## Configuring OctoPrint to use Klipper
 The OctoPrint web server needs to be configured to communicate with the Klipper host software. Using a web browser, login to the OctoPrint web page and then configure the following items:
