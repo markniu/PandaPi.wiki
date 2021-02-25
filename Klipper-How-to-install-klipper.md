@@ -7,7 +7,7 @@ The official installation of Klipper:
 ## Prepping an OS image
 Start by installing OctoPi on the Raspberry Pi computer. Use OctoPi v0.17.0 or later - see the octopi releases for release information. One should verify that OctoPi boots and that the OctoPrint web server works. After connecting to the OctoPrint web page, follow the prompt to upgrade OctoPrint to v1.4.2 or later.
 
-After installing OctoPi and upgrading OctoPrint, it will be necessary to ssh into the target machine to run a handful of system commands. If using a Linux or MacOS desktop, then the “ssh” software should already be installed on the desktop. There are free ssh clients available for other desktops (eg, PuTTY). Use the ssh utility to connect to the Raspberry Pi (ssh pi@octopi – password is “raspberry”) and run the following commands:
+After installing OctoPi and upgrading OctoPrint, it will be necessary to ssh into the target machine to run a handful of system commands. If using a Linux or MacOS desktop, then the “ssh” software should already be installed on the desktop. There are free ssh clients available for other desktops (eg,secureCRT, PuTTY). Use the ssh utility to connect to the Raspberry Pi (ssh pi@octopi – password is “raspberry”) and run the following commands:
 ```c
 git clone https://github.com/KevinOConnor/klipper
 ./klipper/scripts/install-octopi.sh
@@ -28,6 +28,14 @@ Once configured, run:
 `make`
 
 after running "make", copy the generated "out/klipper.bin" file to your PC.
+there are many ways to copy files out,for example with secureCRT zmode,
+
+`sudo apt-get install lrzsz`
+
+`sz out/klipper.bin `
+
+then you can see the klipper.bin in your computer, find the path from:Options-->Session Options-->X/Y/Zmodem-->Download:
+
 
 ### Flashing the micro-controller
  Connect to board with stlinkV2 .
@@ -52,7 +60,7 @@ From the main page, under the “Connection” section (at the top left of the p
 
 Once connected, navigate to the “Terminal” tab and type “status” (without the quotes) into the command entry box and click “Send”. The terminal window will likely report there is an error opening the config file - that means OctoPrint is successfully communicating with Klipper. Proceed to the next section.
 
-## init the raspberry PI GPIO as float and input
+## Init the raspberry PI GPIO as float and input
 
 `pi@octopi:~$ nano /home/pi/gpio_pullup.py`
 
