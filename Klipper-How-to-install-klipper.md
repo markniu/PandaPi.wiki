@@ -1,4 +1,4 @@
-only for board(>V2.8)
+only for board(>=V2.8)
 
 The official installation of Klipper:
 
