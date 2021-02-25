@@ -64,7 +64,7 @@ Once connected, navigate to the “Terminal” tab and type “status” (withou
 
 `pi@octopi:~$ nano /home/pi/gpio_pullup.py`
 
-And paste the following python code
+1)paste the following python code in the gpio_pullup.py 
 
 ```c
 #import libraries
@@ -104,7 +104,7 @@ GPIO.setup(27,GPIO.IN,pull_up_down=GPIO.PUD_UP)
 print "GPIO init"
 ```
 
-add to boot up shell file
+2)add to boot up shell file
 
  `pi@octopi:~$ sudo nano /etc/rc.local`
 
@@ -119,7 +119,7 @@ paste this line in the rc.local before the `exit 0`
 
 `sudo nano /boot/cmdline.txt `
 
-2)add this line `dtoverlay=pi3-disable-bt` to the end of config.txt
+2)add this line `dtoverlay=pi3-disable-bt` in the end of config.txt
 
 `sudo nano /boot/config.txt`
 
@@ -127,6 +127,7 @@ paste this line in the rc.local before the `exit 0`
 ## Configuring Klipper
 
 `nano ~/printer.cfg`
+
 copy the following to the printer.cfg.
 
 ```c
@@ -210,6 +211,12 @@ max_z_velocity: 5
 max_z_accel: 100
 ```
 After creating and editing the file it will be necessary to issue a “restart” command in the OctoPrint web terminal to load the config. A “status” command will report the printer is ready if the Klipper config file is successfully read and the micro-controller is successfully found and configured. It is not unusual to have configuration errors during the initial setup - update the printer config file and issue “restart” until “status” reports the printer is ready.
+
+“restart” command: 
+
+`sudo service klipper stop`
+
+`sudo service klipper start`
 
 Klipper reports error messages via the OctoPrint terminal tab. The “status” command can be used to re-report error messages. The default Klipper startup script also places a log in /tmp/klippy.log which provides more detailed information.
 
