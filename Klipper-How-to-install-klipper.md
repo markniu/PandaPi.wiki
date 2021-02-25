@@ -114,11 +114,12 @@ paste this line in the rc.local before the `exit 0`
 
 
 ## Enable the UART of raspberryPI 
+
 1)remove all the console options in cmdline.txt
 
 `sudo nano /boot/cmdline.txt `
 
-2) add this line `dtoverlay=pi3-disable-bt` to the config.txt
+2)add this line `dtoverlay=pi3-disable-bt` to the end of config.txt
 
 `sudo nano /boot/config.txt`
 
