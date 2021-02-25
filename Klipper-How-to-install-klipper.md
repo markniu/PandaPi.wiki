@@ -106,7 +106,7 @@ print "GPIO init"
 
 add to boot up shell file
 
- `pi@octopi:~$ nano /etc/rc.local`
+ `pi@octopi:~$ sudo nano /etc/rc.local`
 
 paste this line in the rc.local before the `exit 0`
 
