@@ -113,6 +113,16 @@ paste this line in the rc.local before the `exit 0`
 `python /home/pi/gpio_pullup.py`
 
 
+## Enable the UART of raspberryPI 
+1)remove all the console options in cmdline.txt
+
+`sudo nano /boot/cmdline.txt `
+
+2) add this line `dtoverlay=pi3-disable-bt` to the config.txt
+
+`sudo nano /boot/config.txt`
+
+
 ## Configuring Klipper
 
 `nano ~/printer.cfg`
