@@ -1,6 +1,6 @@
 **Not recommend manual MCU firmware flash unless there is new firmware update.**
 
-1. Connect stlinkV2([about $3](https://www.amazon.com/Semoic-Aluminum-Emulator-Downloader-ST-Link/dp/B07MNDB5LV/ref=sr_1_18?keywords=stlink+v2&qid=1572918926&sr=8-18)) to board.
+1. Connect stlinkV2([about $6](https://www.amazon.com/Ximimark-ST-Link-Programming-Emulator-Downloader/dp/B07FCTR43B/ref=pd_day0_3?pd_rd_w=t9xHY&pf_rd_p=8ca997d7-1ea0-4c8f-9e14-a6d756b83e30&pf_rd_r=CXB7J44AK6AHW6Z2XSBC&pd_rd_r=d4b76d8e-8dff-4f13-a2f8-418798906b67&pd_rd_wg=qixEt&pd_rd_i=B07FCTR43B&psc=1)) to board.
 
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg)
 
