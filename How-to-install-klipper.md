@@ -38,7 +38,7 @@ then you can see the klipper.bin in your computer, find the path from:Options-->
 
 
 ### Flashing the micro-controller
- Connect to board with stlinkV2 .
+ Connect to board with stlinkV2([$5](https://www.pandapi3d.com/product-page/stlink-v2-flash-firmware-mcu-stm32)) .
 
 <img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg"/>
 
