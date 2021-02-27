@@ -229,6 +229,7 @@ After Klipper reports that the printer is ready go on to the config check docume
 ## Wiring:
   put the jumpers on the H4 to Klipper printing mode.
 
+<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/154833.jpg"/>
 
 
 
