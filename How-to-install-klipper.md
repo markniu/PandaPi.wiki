@@ -26,7 +26,7 @@ Select the appropriate micro-controller and review any other options provided.
 
 Disable the sleep mode
 
- the stlinkv2 debug port will be disabled while in sleep mode,that will cause you hard to flash firmware next.
+ the stlinkv2 debug port will be disabled while in sleep mode,that will cause you hard to flash firmware next time.
 
 `nano ~/klipper/src/sched.c `
 
