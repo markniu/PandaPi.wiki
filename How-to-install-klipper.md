@@ -16,7 +16,7 @@ The above will download Klipper, install some system dependencies, setup Klipper
 
 ## Building and flashing the micro-controller
 
-To compile the micro-controller code, start by running these commands on the Raspberry Pi:
+* To compile the micro-controller code, start by running these commands on the Raspberry Pi:
 ```c
 cd ~/klipper/
 make menuconfig
@@ -24,7 +24,7 @@ make menuconfig
 Select the appropriate micro-controller and review any other options provided. 
 ![menuconfig](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/220111948.jpg) 
 
-Disable the sleep mode
+* Disable the sleep mode
 
  the stlinkv2 debug port will be disabled while in sleep mode,that will cause you hard to flash firmware next time.
 
