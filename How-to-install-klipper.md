@@ -32,30 +32,28 @@ Disable the sleep mode
 
  comment the code like following
 ```c
+// Main task dispatch loop
 static void
 run_tasks(void)
 {
     uint32_t start = timer_read_time();
-
     for (;;) {
         // Check if can sleep
-/* by mark,pandapi,disable sleep       if (tasks_status != TS_REQUESTED) {
+/* by mark,pandapi,disable the sleep mode
+        if (tasks_status != TS_REQUESTED) {
             start -= timer_read_time();
             irq_disable();
             if (tasks_status != TS_REQUESTED) {
                 // Sleep processor (only run timers) until tasks woken
                 tasks_status = TS_IDLE;
                 do {
-                    //irq_wait();
-                   irq_disable();
-                   udelay(50000);udelay(50000);udelay(50000);udelay(50000);
-                   irq_enable(); 
+                    irq_wait();
                 } while (tasks_status != TS_REQUESTED);
             }
             irq_enable();
             start += timer_read_time();
         }
-*/  
+*/
         tasks_status = TS_RUNNING;
 
         // Run all tasks
