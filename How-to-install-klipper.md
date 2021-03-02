@@ -22,7 +22,54 @@ cd ~/klipper/
 make menuconfig
 ```
 Select the appropriate micro-controller and review any other options provided. 
-![menuconfig](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/220111948.jpg)  
+![menuconfig](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/220111948.jpg) 
+
+Disable the sleep mode
+
+ the stlinkv2 debug port will be disabled while in sleep mode,that will cause you hard to flash firmware next.
+
+`nano ~/klipper/src/sched.c `
+
+ comment the code like following
+```c
+static void
+run_tasks(void)
+{
+    uint32_t start = timer_read_time();
+
+    for (;;) {
+        // Check if can sleep
+/* by mark,pandapi,disable sleep       if (tasks_status != TS_REQUESTED) {
+            start -= timer_read_time();
+            irq_disable();
+            if (tasks_status != TS_REQUESTED) {
+                // Sleep processor (only run timers) until tasks woken
+                tasks_status = TS_IDLE;
+                do {
+                    //irq_wait();
+                   irq_disable();
+                   udelay(50000);udelay(50000);udelay(50000);udelay(50000);
+                   irq_enable(); 
+                } while (tasks_status != TS_REQUESTED);
+            }
+            irq_enable();
+            start += timer_read_time();
+        }
+*/  
+        tasks_status = TS_RUNNING;
+
+        // Run all tasks
+        extern void ctr_run_taskfuncs(void);
+        ctr_run_taskfuncs();
+
+        // Update statistics
+        uint32_t cur = timer_read_time();
+        stats_update(start, cur);
+        start = cur;
+    }
+}
+```
+
 Once configured, run:
 
 `make`
