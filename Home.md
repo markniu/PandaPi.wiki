@@ -6,12 +6,12 @@
 
 3.   [Configure Marlin code(optional)](https://github.com/markniu/PandaPi/wiki/How-to-configure-Marlin-code)
 
-4.   [Wiring](https://github.com/markniu/PandaPi/wiki/How-to-wire)
+4.   Wiring （[V2.0/2.5](https://github.com/markniu/PandaPi/wiki/How-to-wire)） / （[V2.8](https://github.com/markniu/PandaPi/wiki/Wiring-for-V2.8)）
 
 
 
 **Advanced topics:**
-
+* [How to install Klipper](https://github.com/markniu/PandaPi/wiki/How-to-install-klipper)
 * [Hardware resources](https://github.com/markniu/PandaPi/wiki/Hardware-resources)
 * [Pins-Map](https://github.com/markniu/PandaPi/wiki/Pins-Map)
 * [How to wire BLtouch](https://github.com/markniu/PandaPi/wiki/How-to-wire-BLtouch)
