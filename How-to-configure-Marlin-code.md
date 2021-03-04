@@ -40,6 +40,8 @@ you can see all the marlin source code are here.
 
 then run "make" to compile
 
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/lib`
+
 `sudo make clean;sudo make `
 
 by the way,you can download the source code from github,and copy the pandapi folder to the U drive,plug it to raspberry Pi and then run make command in the pandapi folder.
