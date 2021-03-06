@@ -1,5 +1,4 @@
 
-## Serial LCD Work with OctoPrint
 This [Serial UART LCD touch screen](https://github.com/markniu/Panda_LCD800480D) can work with OctoPrint,without HDMI or install desktop.
 
 ### you can control the octo printing from the lcd, or control the lcd printing from octopi web page.
