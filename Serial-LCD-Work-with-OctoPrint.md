@@ -18,7 +18,18 @@ add the following line to the octopi_key.txt and save.
 `X-Api-Key:ECFAC7A99021419AB1845CA3F47538A6`
 
 ## Old version LCD
-if you LCD is old,you can [Download](https://drive.google.com/drive/folders/1toJU_dtaq2irLVg9aK6b8gs5-JVmY1cc?usp=sharing) and [update](https://github.com/markniu/Panda_LCD800480D#uploade-ui-files-to-screen) it
+if you LCD is old,you can [Download](https://drive.google.com/drive/folders/1toJU_dtaq2irLVg9aK6b8gs5-JVmY1cc?usp=sharing) and update it as the following steps:
 
+Step 1：Format the TF card and copy files run windows command system as administrator, then enter：
+```c
+format g:/fs:fat32/a:4096/q
+```
+Note: g is the drive letter of your TF card ，and the card size must be 1-16G.
+
+Step 2：Copy the folder DWIN_SET which contained your newest 32.icl to TF card,LCD will only recognize this folder name;
+
+Step3:  Insert the TF card into the card socket (back side of the screen) ,and then power on the screen. Wait for the blue screen and appear on the first line of the screen “SD Card Process... END !” it’s may take 1-2minutes. Turn off the power and unplug out the TF card, re-power the screen Wait for the boot screen.
+
+<img width="400"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/update_lcd.jpg"/>
 
 
