@@ -17,8 +17,8 @@ add the following line to the octopi_key.txt and save.
 
 `X-Api-Key:ECFAC7A99021419AB1845CA3F47538A6`
 
-## Old version LCD
-if you LCD is old,you can [Download](https://drive.google.com/drive/folders/1toJU_dtaq2irLVg9aK6b8gs5-JVmY1cc?usp=sharing) and update it as the following steps:
+## For Old version LCD
+if your LCD is old,you can [Download](https://drive.google.com/drive/folders/1toJU_dtaq2irLVg9aK6b8gs5-JVmY1cc?usp=sharing) and update it as the following steps:
 
 Step 1：Format the TF card and copy files run windows command system as administrator, then enter：
 ```c
