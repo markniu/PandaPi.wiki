@@ -31,4 +31,5 @@ Step3:  Insert the TF card into the card socket (back side of the screen) ,and t
 
 <img width="400"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/update_lcd.jpg"/>
 
+note:this function only works with PandaPi print mode and version after 2021.3.6 that include marlin and LCD.
 
