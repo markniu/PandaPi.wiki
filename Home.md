@@ -11,7 +11,6 @@
 
 
 **Advanced topics:**
-* [How to install Klipper](https://github.com/markniu/PandaPi/wiki/How-to-install-klipper)
 * [Hardware resources](https://github.com/markniu/PandaPi/wiki/Hardware-resources)
 * [Pins-Map](https://github.com/markniu/PandaPi/wiki/Pins-Map)
 * [How to wire BLtouch](https://github.com/markniu/PandaPi/wiki/How-to-wire-BLtouch)
@@ -28,6 +27,7 @@
 * [How-to-install-desktop(HDMI_LCD)](https://github.com/markniu/PandaPi/wiki/How-to-install-desktop(HDMI_LCD))
 * [How-to-plugin-OctoPrint-Enclosure](https://github.com/markniu/PandaPi/wiki/How-to-plugin-OctoPrint-Enclosure(DTH11-temperature-humidity-sensor))
 * [How-to-use-PID-auto-tune](https://github.com/markniu/PandaPi/wiki/How-to-use-PID-auto-tune)
+* [How to install Klipper](https://github.com/markniu/PandaPi/wiki/How-to-install-klipper)
 
 
 
