@@ -20,8 +20,6 @@ exp1---->exp1
 
 exp2---->exp2
 
-<img width="500"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/enderlcd.jpg"/> 
-
 ### 2)connect to RepRapDiscount Full Graphic Smart Controller
 exp1---->exp1
 
