@@ -10,7 +10,9 @@ this application key is needed for controlling the octo printing for lcd.
 
 <img  width="800"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/60305.jpg"/>
 
-2. Configure application keys by create/editing octopi_key.txt on the root of the flashed card when using it like a thumb drive.
+2. Configure application keys 
+
+ create/editing octopi_key.txt on the root of the flashed card when using it like a thumb drive,or from SSH with command line:`nano /boot/octopi_key.txt`  
 
 add the following line to the octopi_key.txt and save.
 
