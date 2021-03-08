@@ -12,9 +12,9 @@ this application key is needed for controlling the octo printing for lcd.
 
 2. Configure application keys 
 
- create/editing octopi_key.txt on the root of the flashed card when using it like a thumb drive,or from SSH with command line:`nano /boot/octopi_key.txt`  
+ Create/editing octopi_key.txt on the root of the flashed card when using it like a thumb drive,or from SSH with command line:`nano /boot/octopi_key.txt`  
 
-add the following line to the octopi_key.txt and save.
+copy the application key to the octopi_key.txt like the following and save.
 
 `X-Api-Key:ECFAC7A99021419AB1845CA3F47538A6`
 
