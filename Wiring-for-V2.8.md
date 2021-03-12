@@ -39,3 +39,8 @@ FAN2 | 	Fan2a | Fan2b | for motor driver | it will be opened automatically if th
 FAN3 | 	Fan3a | Fan3b | model cooler | M106: Set Fan Speed 0~255,M107: Fan Off. E.g "M106 P1 S255"
 
    Because the MCU control all the Fans and heaters,and it can not be changed by the marlin code. if you want to re-define them the best way is to re-splice the fan connectors.
+
+## 4. proximity sensor
+   sorry for that there is a litte bug hardware for the proximity for the V2.8 2021/2,and you need to remove one resistor like the following.
+   <img width="1024"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/1120.jpg"/> 
+
