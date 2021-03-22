@@ -39,7 +39,7 @@ The notch connectors on this LCD panel are reversed. Cut the notches on the cabl
 ![connectors](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/exp1.jpg)
 
 ### 3)Configure
-  disabled the "DGUS_LCD_UI_PANDAPI" in the Configuration.h by adding `//`  ? the default is for serial screen.
+  disabled the "DGUS_LCD_UI_PANDAPI" in the Configuration.h by adding `//` , the default configuration is for serial screen.
 
 `//#define DGUS_LCD_UI_PANDAPI`
 
