@@ -24,74 +24,13 @@ make menuconfig
 Select the appropriate micro-controller and review any other options provided. 
 ![menuconfig](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/220111948.jpg) 
 
-* Disable the sleep mode
-
- the stlinkv2 debug port will be disabled while in sleep mode,that will cause you hard to flash firmware next time.
-
-`nano ~/klipper/src/sched.c `
-
- comment the code like following
-```c
-// Main task dispatch loop
-static void
-run_tasks(void)
-{
-    uint32_t start = timer_read_time();
-    for (;;) {
-        // Check if can sleep
-/* by mark,pandapi,disable the sleep mode
-        if (tasks_status != TS_REQUESTED) {
-            start -= timer_read_time();
-            irq_disable();
-            if (tasks_status != TS_REQUESTED) {
-                // Sleep processor (only run timers) until tasks woken
-                tasks_status = TS_IDLE;
-                do {
-                    irq_wait();
-                } while (tasks_status != TS_REQUESTED);
-            }
-            irq_enable();
-            start += timer_read_time();
-        }
-*/
-        tasks_status = TS_RUNNING;
-
-        // Run all tasks
-        extern void ctr_run_taskfuncs(void);
-        ctr_run_taskfuncs();
-
-        // Update statistics
-        uint32_t cur = timer_read_time();
-        stats_update(start, cur);
-        start = cur;
-    }
-}
-```
-
 Once configured, run:
 
 `make`
 
-after running "make", copy the generated "out/klipper.bin" file to your PC.
-there are many ways to copy files out,for example with secureCRT zmode,
-
-`sudo apt-get install lrzsz`
-
-`sz out/klipper.bin `
-
-then you can see the klipper.bin in your computer, find the path from:Options-->Session Options-->X/Y/Zmodem-->Download:
-
 
 ### Flashing the micro-controller
- Connect to board with stlinkV2([$5](https://www.pandapi3d.com/product-page/stlink-v2-flash-firmware-mcu-stm32)) .
-
-<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg"/>
-
- Install flash tool [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html)
-
-Connect STLinkV2 to PC,Start to flash klipper.bin to the MCU.
-
-<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash.jpg"/>
+ 
 
 
 ## Configuring OctoPrint to use Klipper
@@ -106,70 +45,6 @@ In the Settings tab, navigate to the “Behavior” sub-tab and select the “Ca
 From the main page, under the “Connection” section (at the top left of the page) make sure the “Serial Port” is set to “/tmp/printer” and click “Connect”. (If “/tmp/printer” is not an available selection then try reloading the page.)
 
 Once connected, navigate to the “Terminal” tab and type “status” (without the quotes) into the command entry box and click “Send”. The terminal window will likely report there is an error opening the config file - that means OctoPrint is successfully communicating with Klipper. Proceed to the next section.
-
-## Init the raspberry PI GPIO as float and input
-
-`pi@octopi:~$ nano /home/pi/gpio_pullup.py`
-
-1)paste the following python code in the gpio_pullup.py 
-
-```c
-#import libraries
-import RPi.GPIO as GPIO
-import time
-#GPIO Basic initialization
-GPIO.setmode(GPIO.BCM)
-GPIO.setwarnings(False)
-
-#Initialize your pin
-
-GPIO.setup(1,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(2,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(3,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(4,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(5,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(6,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(7,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(8,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(9,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(10,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(11,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(12,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(13,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(16,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(17,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(18,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(19,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(20,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(21,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(22,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(23,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(24,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(25,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(26,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-GPIO.setup(27,GPIO.IN,pull_up_down=GPIO.PUD_UP)
-print "GPIO init"
-```
-
-2)add to boot up shell file
-
- `pi@octopi:~$ sudo nano /etc/rc.local`
-
-paste this line in the rc.local before the `exit 0`
-
-`python /home/pi/gpio_pullup.py`
-
-
-## Enable the UART of raspberryPI 
-
-1)remove all the console options in cmdline.txt
-
-`sudo nano /boot/cmdline.txt `
-
-2)add this line `dtoverlay=pi3-disable-bt` in the end of config.txt
-
-`sudo nano /boot/config.txt`
-
 
 ## Configuring Klipper
 
@@ -257,19 +132,7 @@ max_accel: 3000
 max_z_velocity: 5
 max_z_accel: 100
 ```
-After creating and editing the file it will be necessary to issue a “restart” command in the OctoPrint web terminal to load the config. A “status” command will report the printer is ready if the Klipper config file is successfully read and the micro-controller is successfully found and configured. It is not unusual to have configuration errors during the initial setup - update the printer config file and issue “restart” until “status” reports the printer is ready.
 
-“restart” command: 
-
-`sudo service klipper stop`
-
-`sudo service klipper start`
-
-Klipper reports error messages via the OctoPrint terminal tab. The “status” command can be used to re-report error messages. The default Klipper startup script also places a log in /tmp/klippy.log which provides more detailed information.
-
-In addition to common g-code commands, Klipper supports a few extended commands - “status” and “restart” are examples of these commands. Use the “help” command to get a list of other extended commands.
-
-After Klipper reports that the printer is ready go on to the config check document to perform some basic checks on the pin definitions in the config file.
 
 ## Wiring:
   put the jumpers on the H4 to Klipper printing mode.
