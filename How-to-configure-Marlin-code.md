@@ -2,7 +2,7 @@ the default configure of Marlin in the Pi IMG is for printer ender3,for other pr
 
 ### There are two ways to compile marlin:
 
-# Edit and compile with Browser
+# Method 1.Edit and compile with Browser
 **1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone. here my PI's IP address is 192.168.1.13**
 
 ![Opensource](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/090238.jpg)
@@ -25,7 +25,7 @@ the default configure of Marlin in the Pi IMG is for printer ender3,for other pr
 
 **this PandPi source code based on marlin firmware**,except the temperature and fan control code that are running on pandaPI MCU,so you can reference http://marlinfw.org/docs/configuration/configuration.html
 
-# Compile it with command line(SSH)
+# Method 2.Compile it with command line(SSH)
 setup ssh https://www.raspberrypi.org/documentation/remote-access/ssh/windows.md
 
 ### 1. compile source code:
