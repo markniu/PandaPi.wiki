@@ -30,8 +30,14 @@ Once configured, run:
 
 
 ### Flashing the micro-controller
- just click the "Run Klipper mode",it will flashing the MCU 
-![flashing](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg) 
+ Configure the hardware with line and jumppers
+
+<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/29113109.jpg"/>
+
+ then click the "Run Klipper mode",it will flashing the MCU 
+
+<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg"/>
+
 
 ## Configuring OctoPrint to use Klipper
 The OctoPrint web server needs to be configured to communicate with the Klipper host software. Using a web browser, login to the OctoPrint web page and then configure the following items:
