@@ -1,0 +1,23 @@
+
+### There are 2 ways to Flashing MCU firmware:
+# 1,from webpage. 
+the v2.8 and later version has bootloader,so after configure the hardware with jumpers and lines,just click the button(Run Pandapi mode/Run Klipper mode) on the webpage.
+
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/29113109.jpg)
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg)
+
+
+# 2,with stlink tools.
+
+1). Connect stlinkV2 to board.
+
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash1.jpg)
+
+
+2). Install flash tool [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html)
+
+3). Download MCU firmware: [MCU hex](https://github.com/markniu/PandaPi/tree/master/firmware) file.
+
+4). Connect STLinkV2 to PC,Start to flash.
+
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/flash.jpg)
