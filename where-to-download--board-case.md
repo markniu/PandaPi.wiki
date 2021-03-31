@@ -5,6 +5,8 @@
 
 [board V2.5 case stl](https://www.thingiverse.com/thing:4595706?fbclid=IwAR39OIr9Ie0YJpiJKKLraolYh1joEffx6VD2Iqu8hDtHolL1gZF4Qs0xAOI)
 
+[board V2.5/V2.8 case for 3030 hole for heatsink on the V2.8 untested](https://thangs.com/moorviper/PandaPi-2x-Case-14230)
+
 anyone who changes or adds anything is appreciated.
 
 
