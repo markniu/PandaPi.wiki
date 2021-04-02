@@ -1,6 +1,6 @@
-Since the default configuration is for Ender3, the following 4 points of ender5 should be changed.
+Since the default configuration is for Ender3, the following 4 points for ender5 should be changed in Configuration.h.
 
-1) the PID for hotend
+### 1) the PID for hotend
 
 Ender3:
 ```c
@@ -10,7 +10,7 @@ Ender5:
 ```c
   #define DEFAULT_Ki 1.08
 ```
-2) Axis Steps for Z
+### 2) Axis Steps for Z
 Ender3:
 ```c
 #define DEFAULT_AXIS_STEPS_PER_UNIT   { 80, 80, 400, 93 }    
@@ -21,7 +21,7 @@ Ender5:
 
 ```
 
-3) Stepper direction
+### 3) Stepper direction
 Ender3:
 ```c
 #define INVERT_X_DIR true
@@ -35,7 +35,7 @@ Ender5:
 #define INVERT_Z_DIR true
 
 ```
-4) The size of the print bed
+### 4) The size of the print bed
 Ender3:
 ```c
 #define X_BED_SIZE 220
