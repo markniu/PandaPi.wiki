@@ -2,11 +2,11 @@
 ### There are 2 ways to Flashing MCU firmware:
 # Method 1. Flashing with RaspberryPi from webpage. 
 
-the v2.8 2021/3 and later version has bootloader,so after configure the hardware with jumpers and lines,
+the v2.8 2021/3 and later version has bootloader,so we can flash it from the RaspberryPi.
 
-then click the button(Run Pandapi mode/Run Klipper mode) on the webpage.
-
+### 1) configure the hardware with jumpers and line
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/29113109.jpg)
+### 2) click the button(Run Pandapi mode/Run Klipper mode) on the webpage.
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg)
 
 
