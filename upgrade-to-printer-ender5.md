@@ -1,4 +1,4 @@
-Since the default configuration is for Ender3, the following 4 points for ender5 should be changed in Configuration.h.
+Since the default configuration is for Ender3, the following 4 points should be changed for ender5 in Configuration.h.
 
 ### 1) the PID for hotend
 
