@@ -1,4 +1,4 @@
-### 1，compile RT kernel and replace the old one in the image of octopi;
+### 1，Build RT kernel and replace the old one in the image of octopi;
 https://www.instructables.com/64bit-RT-Kernel-Compilation-for-Raspberry-Pi-4B-/
 
 ### 2,  install tty0tty driver:
