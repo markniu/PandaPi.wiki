@@ -48,7 +48,7 @@ Ender5:
 
 ```
 
-and make sure to enable the noise threshold for endstop
+and make sure to enable the noise threshold for the endstop
 ```c
 #define ENDSTOP_NOISE_THRESHOLD 2
 ```
