@@ -76,6 +76,6 @@ will i still be able to control the lights and psu from the pi ?
 
 you can find all the GPIO pins of raspberryPi on pandapi board. if your printer have only one extruder, the GPIO for E1 and E2 drivers are free,so you can connect them out from the driver connector and used as you want. 
 
-<img width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/unusedpins.jpg"/>
+<img width="800"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/unusedpins.jpg"/>
 
 
