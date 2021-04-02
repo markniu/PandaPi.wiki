@@ -48,7 +48,7 @@ Pins for LCD12864 REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER
 
 ```
 
-For example, if you want to plug the E0 motor line to the E2 connector on the board.
+For example, if you want to switch extruder motor E0 and E2 on the board.
 just switch the driver pins of E0 and E2 in pins_PANDA_PI.h
 
 before:
@@ -71,3 +71,11 @@ after:
 #define E2_DIR_PIN         6
 #define E2_ENABLE_PIN      0
 ```
+
+will i still be able to control the lights and psu from the pi ?
+
+you can find all the GPIO pins of raspberryPi on pandapi board. if your printer have only one extruder, the GPIO for E1 and E2 drivers are free,so you can connect them out from the driver connector and used as you want. 
+
+<img width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/unusedpins.jpg"/>
+
+
