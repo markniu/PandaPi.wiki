@@ -9,6 +9,8 @@ https://github.com/freemed/tty0tty
 
 `svn co https://github.com/markniu/doc_test.git/trunk/imges/html`
 
+`sudo chmod 777 /home/pi/phtml/html/*`
+
 ### 4,download marlin source code  
 `cd /home/pi/PandaPI/ `
 
@@ -23,6 +25,8 @@ https://github.com/freemed/tty0tty
 
 `cp pi_marlin /home/pi`
 
+if there are problems about libpi.so or libwiringPi.so, you can copy them from the older image. note: the files of *.so in the 32bit image can not run in 64 bit image. 
+
 ### 6,add the autorun command in the start shell `/etc/rc.local`
 `node /home/pi/phtml/html/webserver.js &`
 
@@ -30,6 +34,17 @@ https://github.com/freemed/tty0tty
 
 ### 7.configure auto mount USB stick
 https://raspberrypi.stackexchange.com/questions/66169/auto-mount-usb-stick-on-plug-in-without-uuid
+
+note: change the `/media/usb1 .../media/usb4 ` to `/media/usb `,marlin only recognize the /media/usb folder  
+
+### 8.Enable the UART port on Pi
+remove the `console=serial0,115200 console=tty1 ` in cmdline.txt
+
+`sudo nano /boot/cmdline.txt`
+
+add one line `dtoverlay=pi3-disable-bt` in config.txt
+
+`sudo nano /boot/config.txt`
 
 End, good luck! :)
 
