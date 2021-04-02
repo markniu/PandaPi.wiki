@@ -6,11 +6,11 @@ This [Serial UART LCD touch screen](https://github.com/markniu/Panda_LCD800480D)
 ## Configure application key
 this application key is needed for controlling the octo printing for lcd.
 
-1. Generate and copy the application keys in octopi web page setting.
+### 1. Generate and copy the application keys in octopi web page setting.
 
 <img  width="800"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/60305.jpg"/>
 
-2. Configure application keys 
+### 2. Configure application keys 
 
  Create/editing octopi_key.txt on the root of the flashed card when using it like a thumb drive,or from SSH with command line:
 
