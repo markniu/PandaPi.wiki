@@ -28,9 +28,13 @@ https://github.com/freemed/tty0tty
 if there are problems about libpi.so or libwiringPi.so, you can copy them from the older image. note: the files of *.so in the 32bit image can not run in 64 bit image. 
 
 ### 6,add the autorun command in the start shell `/etc/rc.local`
+`python /home/pi/gpio_pullup.py`
+
 `node /home/pi/phtml/html/webserver.js &`
 
 `/home/pi/phtml/html/monitor.sh & `
+
+add [gpio_pullup.py](https://github.com/markniu/PandaPi/wiki/How-to-install-klipper_no_bootloader#init-the-raspberry-pi-gpio-as-float-and-input)
 
 ### 7.configure auto mount USB stick
 https://raspberrypi.stackexchange.com/questions/66169/auto-mount-usb-stick-on-plug-in-without-uuid
@@ -45,6 +49,10 @@ remove the `console=serial0,115200 console=tty1 ` in cmdline.txt
 add one line `dtoverlay=pi3-disable-bt` in config.txt
 
 `sudo nano /boot/config.txt`
+###  9. install software for flash MCU bootloader
+`sudo pip install pyserial`
+
+`sudo apt-get install lrzsz`
 
 End, good luck! :)
 
