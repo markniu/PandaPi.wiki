@@ -1,4 +1,4 @@
-For PandaPI board(>=V2.8),[Schematic](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/doc/Schematic_PandaPiV2.8.pdf),Based on the official installation of [Klipper](https://www.klipper3d.org/Installation.html):
+For PandaPI board(>=V2.8),[Schematic](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/doc/Schematic_PandaPiV2.8.pdf)
 
 ## Prepping an OS image
 After [Flashing OS image](https://github.com/markniu/PandaPi/wiki/How-to-Flash-img-&-WIFI-setup), it will be necessary to ssh into the target machine to run a handful of system commands. If using a Linux or MacOS desktop, then the “ssh” software should already be installed on the desktop. There are free ssh clients available for other desktops (eg,secureCRT, [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)). Use the ssh utility to connect to the Raspberry Pi (ssh pi@octopi – password is “raspberry”) and run the following commands:
