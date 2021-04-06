@@ -1,4 +1,4 @@
-Only for PandaPI board(>=V2.8),[Schematic](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/doc/Schematic_PandaPiV2.8.pdf)
+For PandaPI board(>=V2.8),[Schematic](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/doc/Schematic_PandaPiV2.8.pdf)
 
 Based on the official installation of Klipper:
 
