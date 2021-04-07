@@ -30,4 +30,7 @@ make sure the "ADVANCED_PAUSE_FEATURE" is enabled in configuration_adv.h
 
 If you want to debug and find more, you can search "FILAMENT_RUNOUT_SENSOR" in the temperature.cpp and "poll_runout_pins" in the runout.h.
 
-note: those runout pins will work only the temperature of hotend0 above the 120 degress.because they are remaped from the SWD flash firmware pins and for easly flash the firmware next. you can see the firmware code here, seach "Extruder.tar_temper[0]>1200" https://github.com/markniu/PandaPi/blob/master/firmware/pandapi_stm32f103/src/main.c
+### note: 
+those runout pins will work only the temperature of hotend0 above the 120 degrees.because they are remaped from the SWD flash firmware pins and for easly flash the firmware next. 
+
+you can see the firmware code here, seach "Extruder.tar_temper[0]>1200" https://github.com/markniu/PandaPi/blob/master/firmware/pandapi_stm32f103/src/main.c
