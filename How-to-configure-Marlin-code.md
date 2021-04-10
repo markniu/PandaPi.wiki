@@ -1,4 +1,5 @@
 the default configure of Marlin in the Pi IMG is for printer ender3,for other printers you may need to configure it.
+normally,only the direction of the motors,logic of endstops,print size needs to be change.
 
 ### There are two ways to compile marlin:
 
