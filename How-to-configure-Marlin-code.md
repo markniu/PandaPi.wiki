@@ -7,7 +7,7 @@ normally,only the direction of the motors,logic of endstops,print size needs to 
 # Method 1.Edit and compile with Browser
 **1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone. here my PI's IP address is 192.168.1.229**
 
-![Opensource](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/090238.jpg)
+<img    src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/090238.jpg"/>
 
 **2. Save changes.**
   If you changed the source code e.g Configuration.h,you need to save it.
