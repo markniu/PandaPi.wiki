@@ -5,7 +5,7 @@ normally,only the direction of the motors,logic of endstops,print size needs to 
 ### There are two ways to compile marlin:
 
 # Method 1.Edit and compile with Browser
-**1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone. here my PI's IP address is 192.168.1.13**
+**1. open the http://RaspberryPi_IP:8181/ with browser on your computer or phone. here my PI's IP address is 192.168.1.229**
 
 ![Opensource](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/090238.jpg)
 
@@ -21,6 +21,9 @@ normally,only the direction of the motors,logic of endstops,print size needs to 
 
 **Update Raspbian.**
   Update this web edit tool or other files in the Raspberry Pi system.
+
+**Run PandaPI/Klipper mode.**
+  it will flash the pandapi firmware or klipper firmware to mcu and set the environment of rasspberryPi to run pandapi marlin or klipper at next boot up.
 
 **Update source.**
   Update to the newest marlin source code from pandapi github,this update will overwirte the local files,and the old files will be backuped up.
