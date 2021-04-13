@@ -24,7 +24,7 @@ Once configured, run:
 
 
 ### Flashing the micro-controller
- Configure the hardware with line and jumppers
+ Configure the hardware with jumppers and line (you can remove that yellow line after flashing which is only used for resetting mcu when flashing)
 
 <img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/29113109.jpg"/>
 
