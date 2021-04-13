@@ -28,7 +28,7 @@ Once configured, run:
 
 <img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/29113109.jpg"/>
 
- then click the "Run Klipper mode",it will flashing the MCU 
+ then open browser enter http://your_rasspberrPI_IP:8181, click the "Run Klipper mode",it will flashing the MCU 
 
 <img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg"/>
 
