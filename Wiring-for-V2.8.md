@@ -35,14 +35,14 @@ disabled the "DGUS_LCD_UI_PANDAPI" in the Configuration.h by adding `//` , the d
 
 ## 3. Fans:
 
-name | 24V | 3V-20v |  | gcode control  |
+name | 24V | 3V-20V |  | gcode control  |
 --- | --- | --- | --- | --- 
 FAN0 | 	FAN0_A | FAN0_B | hotend | it will be opened automatically if the temperature of Hotend0 is higher than 60°C.
 FAN1 |  FAN1_A | FAN1_B | model cooler | M106: Set Fan Speed 0~255, E.g "M106 P0 S255"
 FAN2 | 	FAN2_A | FAN2_B | for motor driver | it will be opened automatically if the driver is working.
 FAN3 | 	FAN3_A | FAN3_B | model cooler | M106: Set Fan Speed 0~255,M107: Fan Off. E.g "M106 P1 S255"
 
- **FANx_B 3V-20v **:you can change the output voltage value of FAN0_B,FAN1_B,FAN2_B,FAN3_B by adjusting the PR1.
+ **FANx_B 3V-20V**: you can change the output voltage value of FAN0_B,FAN1_B,FAN2_B,FAN3_B by adjusting the PR1.
 
    Because the MCU control all the Fans and heaters,and it can not be changed by the marlin code. if you want to re-define them the best way is to re-splice the fan connectors.
 
