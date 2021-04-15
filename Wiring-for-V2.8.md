@@ -39,7 +39,7 @@ name | 24V | 3V-20V |  | gcode control  |
 --- | --- | --- | --- | --- 
 FAN0 | 	FAN0_A | FAN0_B | hotend | it will be opened automatically if the temperature of Hotend0 is higher than 60°C.
 FAN1 |  FAN1_A | FAN1_B | model cooler | M106: Set Fan Speed 0~255, E.g "M106 P0 S255"
-FAN2 | 	FAN2_A | FAN2_B | for motor driver | it will be opened automatically if the driver is working.
+FAN2 | 	FAN2_A | FAN2_B | case cooler | The default speed is 70% when idle, and 100% when the motor is working.
 FAN3 | 	FAN3_A | FAN3_B | model cooler | M106: Set Fan Speed 0~255,M107: Fan Off. E.g "M106 P1 S255"
 
  **FANx_B 3V-20V**: you can change the output voltage value of FAN0_B,FAN1_B,FAN2_B,FAN3_B by adjusting the PR1.
