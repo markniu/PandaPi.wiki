@@ -8,6 +8,17 @@ git clone https://github.com/KevinOConnor/klipper
 ```
 The above will download Klipper, install some system dependencies, setup Klipper to run at system startup, and start the Klipper host software. It will require an internet connection and it may take a few minutes to complete.
 
+if there is error like this:
+
+`dpkg: unrecoverable fatal error, aborting:`
+ `files list file for package 'nodejs' is missing final newline`
+
+please run
+
+ `sudo mv /var/lib/dpkg/info/nodejs.list .`
+
+and then try again.
+
 ## Building and flashing the micro-controller
 
 * To compile the micro-controller code, start by running these commands on the Raspberry Pi:
