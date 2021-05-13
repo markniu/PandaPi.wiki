@@ -33,7 +33,7 @@ Step 2：Copy the folder `DWIN_SET` which contained your newest 32.icl etc. to T
 
 Step3:  Insert the TF card into the card socket (back side of the screen) ,and then power on the screen. Wait for the blue screen and appear on the first line of the screen “SD Card Process... END !” it’s may take 1-2minutes. Turn off the power and unplug out the TF card, re-power the screen Wait for the boot screen.
 
-<img width="400"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/update_lcd.jpg"/>
+<img width="400"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/update_lcd.jpg"/>
 
 note:this `lcd works with octoprint` function only works with PandaPi print mode and software version after 2021.3.6 (include marlin and LCD).
 
