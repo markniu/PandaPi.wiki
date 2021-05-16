@@ -6,7 +6,13 @@
 3Pin | 	Brown(GND) , Red(5V) , Orange(control signal) | 5V , G(GND) , S(control signal)
 2Pin | 	Black(GND) , White(Zmin) |  G(GND) , Zmin
 
+V2.5
+
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/25_bltouch.jpg)
+
+V2.8
+
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/6161450.png)
 
 * **BLTOUCH3.X**:
 
