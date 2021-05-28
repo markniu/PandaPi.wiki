@@ -12,7 +12,7 @@
 * [OctoPi Serial Touch Screen](https://github.com/markniu/PandaPi/wiki/Serial-LCD-Work-with-OctoPrint)
 * [How to wire BLtouch](https://github.com/markniu/PandaPi/wiki/How-to-wire-BLtouch)
 * [Run TMC2209 with UART mode](https://github.com/markniu/PandaPi/wiki/How-to-run-TMC2209-with-UART-mode-(V2.0-2.5))
-* [Run TMC2208/2209 with standalone mode](https://github.com/markniu/PandaPi/wiki/How-to-run-TMC2208-TMC2209-with-standalone-mode)
+* [Run A4988,TMC2208/2209 with standalone mode](https://github.com/markniu/PandaPi/wiki/How-to-run-TMC2208-2209,A4988-with-standalone-mode)
 
 * [Wire Proximity sensor](https://github.com/markniu/PandaPi/wiki/How-to-wire-Proximity-sensor)
 * [Customize UI yourself](https://github.com/markniu/PandaPi/wiki/Customize-the-UI-(replace-Image))
