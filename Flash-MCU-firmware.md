@@ -4,7 +4,7 @@
 
 the v2.8 2021/3 and later version has bootloader,so we can flash it from the RaspberryPi.
 
-### 1) configure the hardware with jumpers and line
+### 1) configure the hardware with jumpers and line,the yellow line is used for connectin the reset pin of MCU to PI,so PI can restart the MCU before flashing.
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/29113109.jpg)
 ### 2) click the button(Run Pandapi mode/Run Klipper mode) on the webpage.
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg)
