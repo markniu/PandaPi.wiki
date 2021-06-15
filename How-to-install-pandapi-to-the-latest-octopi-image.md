@@ -1,9 +1,6 @@
 ### 1，Build RT kernel and replace the old one in the image of octopi;
 https://www.instructables.com/64bit-RT-Kernel-Compilation-for-Raspberry-Pi-4B-/
 
-(prebuild rt 5.10.x kernel for use with octopi 0.18) (tested with raspberry pi 3b)(actually breaks haproxy,wlan,ipv6)
-https://github.com/Moorviper/pandaPi_5.10.25-rt35-v7-_kernel
-
 ### 2,  install tty0tty driver:
 https://github.com/freemed/tty0tty
 
