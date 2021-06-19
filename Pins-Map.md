@@ -38,7 +38,7 @@ LCD_ENABLE | 21 | 29 |
 LCD_D4 | 16 | 27 | 
 STLINK_SDA |  |  | PA13
 STLINK_SCL |  |  | PA14
- 
+UART_TMC2209_TX | 14 | 15 |  
 
 
 <img width="450"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/pinmap.jpg"/>
