@@ -1,4 +1,4 @@
-name | PI GPIO | PandaPI | Klipper
+Name | PI GPIO | PandaPI | Klipper
 --- | --- | --- | --- 
 X_Endstop | 18 | 1 | PA3
 Y_Endstop | 23 | 4 | PA4
