@@ -23,3 +23,11 @@ To be sure go to
 in your browser and click on `update source` in the `Edit Marlin` tab when activated the Advanced mode.
 
 
+Actually due to changes at Github
+
+
+`cd ~`
+`cd PandaPI`
+`mv Marlin2.x Marlin2.old`
+`svn checkout https://github.com/<USER>/PandaPi.git/trunk/Marlin2.x`
+
