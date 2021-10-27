@@ -7,7 +7,7 @@ Here is the [Schematic](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/
 ![config](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/75747.jpg)
 
 config drivers tmc2209: 
-* plug in the MS0 and MS1 jumppers
+* plug in jumppers on the MS0 and MS1
 * do not plug in the diag pin of the driver
 
 ## 2. connect to LCD128*64:
@@ -29,7 +29,7 @@ The notch connectors on this LCD panel are reversed. Cut the notches on the cabl
 <img width="500"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/reprap.jpg"/> 
 
 ### 3)configure
-disabled the "DGUS_LCD_UI_PANDAPI" in the Configuration.h by adding `//` , the default configuration is for serial screen.
+disabled the "DGUS_LCD_UI_PANDAPI" in the Configuration.h by adding `//` , because the default configuration is for serial screen.
 
 `//#define DGUS_LCD_UI_PANDAPI`
 
