@@ -1,6 +1,4 @@
 * ## Wiring 
- [BIGTREETECH TMC2209 driver](https://github.com/bigtreetech/TMC2209-V1.1/blob/master/manual/TMC2209-V1.1-manual.pdf)
-
  [TMC2209 datasheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2209_Datasheet_V103.pdf) 
 
 * ## Attaching the TMC2209 to raspberrypi UART
