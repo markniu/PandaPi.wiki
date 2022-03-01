@@ -39,7 +39,10 @@ LCD_D4 | 16 | 27 | | PC1
 STLINK_SDA |  |  | PA13| PA13
 STLINK_SCL |  |  | PA14| PA14
 UART_TMC2209_TX | 14 | 15 | PB10 | PB10
-
+SD_SS|  |  |  | PA4
+SD_SCK |  |  |  | PA5
+SD_MISO |  |  |  | PA6
+SD_MOSI |  |  |  | PA7
 
 <img width="450"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/pinmap.jpg"/>
 
