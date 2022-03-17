@@ -4,7 +4,7 @@
 
 the v2.8 2021/3 and later version has bootloader,so we can flash it from PC.
 
-1. Connect up your printer to your PC via the microUSB port. Make sure the external Power(12/24V) is on.
+1. Connect up your printer to your PC via the microUSB port. Make sure the external Power(12/24V) is on, and jumpers on as showing in bellow picture,also disconnect the uart LCD if have connected uart LCD.
 
 ![](https://github.com/markniu/PandaPi/raw/master/doc/imags/0317112637.jpg)
 
