@@ -1,6 +1,17 @@
 
-### There are 2 ways to Flashing MCU firmware:
-# Method 1. Flashing with RaspberryPi from webpage. 
+### There are 3 ways to Flashing MCU firmware:
+# Method 1. Flashing with PC. 
+
+the v2.8 2021/3 and later version has bootloader,so we can flash it from PC.
+
+1. Connect up your printer to your PC via the microUSB port. Make sure the external Power(12/24V) is on.
+![](https://github.com/markniu/PandaPi/raw/master/doc/imags/0317112637.jpg)
+2. Start the "FlashTool_STM32.exe", make sure you are on the right com port to double-check just unplug your printer and click refresh, the right one will be displayed at the window. 
+
+3. Select the "firmware.bin" and it will ask you to reset your printer,do this by connect the Reset(RST) pin to GND for 1 second and then disconnect.
+![](https://github.com/markniu/PandaPi/raw/master/doc/imags/317113609.jpg)
+
+# Method 2. Flashing with RaspberryPi from webpage. 
 
 the v2.8 2021/3 and later version has bootloader,so we can flash it from the RaspberryPi.
 
@@ -10,7 +21,7 @@ the v2.8 2021/3 and later version has bootloader,so we can flash it from the Ras
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg)
 
 
-# Method 2. Flashing with stlink tools.
+# Method 3. Flashing with stlink tools.
 
 1). Connect stlinkV2 to board.
 
