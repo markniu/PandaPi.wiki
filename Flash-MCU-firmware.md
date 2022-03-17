@@ -12,7 +12,7 @@ the v2.8 2021/3 and later version has bootloader,so we can flash it from PC.
 
 ![](https://github.com/markniu/PandaPi/raw/master/doc/imags/317113609.jpg)
 
-3. Select the "firmware.bin" and it will ask you to reset your printer,do this by connect the Reset(RST) pin to GND for 1 second and then disconnect.
+3. Select the "firmware.bin" and it will ask you to reset your printer,do this by connect the Reset(RST) pin to GND for 1 second and then disconnect,if there is no response please connect and disconnect again.
 
 
 # Method 2. Flashing with RaspberryPi from webpage. 
