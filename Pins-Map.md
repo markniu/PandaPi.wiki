@@ -1,7 +1,7 @@
 Name | PI GPIO | PandaPI | Klipper(V2.8) | Klipper/standalone(V2.9)
 --- | --- | --- | --- | ---
 X_Endstop | 18 | 1 | PA3 | PA3
-Y_Endstop | 23 | 4 | PA4 | PA4
+Y_Endstop | 23 | 4 | PA4 | PC9
 Z_Endstop | 7 | 11 | PA1 | PA1
 X_Step | 4 | 7 | PB8 | PC11
 X_Dir | 27 | 2 | PB6 | PB6
