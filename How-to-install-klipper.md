@@ -172,7 +172,7 @@ dir_pin: PB4
 enable_pin: !PC12
 microsteps: 16
 rotation_distance: 40
-endstop_pin: ^PA4
+endstop_pin: ^PC9
 position_endstop: 0
 position_max: 235
 homing_speed: 50
