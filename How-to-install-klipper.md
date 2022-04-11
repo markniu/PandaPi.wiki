@@ -1,4 +1,4 @@
-For PandaPI board(>=V2.8 2012/3),[Schematic](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/doc/Schematic_PandaPiV2.8.pdf)
+For PandaPI board(>=V2.8 2012/3),[Schematic](https://github.com/markniu/PandaPi/tree/master/doc)
 
 ## Prepping an OS image
 After [Flashing OS image](https://github.com/markniu/PandaPi/wiki/How-to-Flash-img-&-WIFI-setup), it will be necessary to ssh into the target machine to run a handful of system commands. If using a Linux or MacOS desktop, then the “ssh” software should already be installed on the desktop. There are free ssh clients available for other desktops (eg,secureCRT, [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)). Use the ssh utility to connect to the Raspberry Pi (ssh pi@octopi – password is “raspberry”) and run the following commands:
@@ -66,7 +66,8 @@ Once connected, navigate to the “Terminal” tab and type “status” (withou
 
 `nano ~/printer.cfg`
 
-copy the following to the printer.cfg  
+copy the following to the printer.cfg.  
+after that run `sudo service klipper restart` restart klipper
 
 ### printer.cfg for PandaPiV2.8
 
