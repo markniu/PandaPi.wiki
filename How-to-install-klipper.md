@@ -2,10 +2,15 @@ For PandaPI board(>=V2.8 2012/3),[Schematic](https://gitee.com/markyue/pandapi_w
 
 ## Prepping an OS image
 After [Flashing OS image](https://github.com/markniu/PandaPi/wiki/How-to-Flash-img-&-WIFI-setup), it will be necessary to ssh into the target machine to run a handful of system commands. If using a Linux or MacOS desktop, then the “ssh” software should already be installed on the desktop. There are free ssh clients available for other desktops (eg,secureCRT, [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)). Use the ssh utility to connect to the Raspberry Pi (ssh pi@octopi – password is “raspberry”) and run the following commands:
-```c
-git clone https://github.com/KevinOConnor/klipper
-./klipper/scripts/install-octopi.sh
-```
+
+`git clone https://github.com/KevinOConnor/klipper`
+
+`sudo nano ./klipper/scripts/install-octopi.sh`
+
+and comment the line `# sudo apt-get update` in the install-octopi.sh,and save.
+
+`./klipper/scripts/install-octopi.sh`
+
 The above will download Klipper, install some system dependencies, setup Klipper to run at system startup, and start the Klipper host software. It will require an internet connection and it may take a few minutes to complete.
 
 if there is error like this:
@@ -61,7 +66,7 @@ Once connected, navigate to the “Terminal” tab and type “status” (withou
 
 `nano ~/printer.cfg`
 
-copy the following to the printer.cfg.
+copy the following to the printer.cfg (for PandaPiV2.8)
 
 ```c
 [stepper_x]
