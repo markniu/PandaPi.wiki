@@ -2,7 +2,7 @@
  
 1.   [Flash img & setup WIFI](https://github.com/markniu/PandaPi/wiki/How-to-Flash-img-&-WIFI-setup)
 
-2.   Wiring ([V2.8](https://github.com/markniu/PandaPi/wiki/Wiring-for-V2.8)) / ([V2.0/2.5](https://github.com/markniu/PandaPi/wiki/How-to-wire))
+2.   Wiring ([V2.8/2.9](https://github.com/markniu/PandaPi/wiki/Wiring-for-V2.8)) / ([V2.0/2.5](https://github.com/markniu/PandaPi/wiki/How-to-wire))
 
 3.   [Configure your printer](https://github.com/markniu/PandaPi/wiki/How-to-configure-Marlin-code)
 
