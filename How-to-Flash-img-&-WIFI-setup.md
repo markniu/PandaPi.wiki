@@ -22,7 +22,7 @@ You will need to use an image writing tool to install the image you have downloa
 * Review your selections and click 'Flash!' to begin writing data to the SD card.
 
 ## 3. WIFI setup
-Configure your WiFi connection by editing octopi-wpa-supplicant.txt on the root of the flashed card when using it like a thumb drive. Important: Do not use WordPad (Windows) or TextEdit (MacOS X) for this, those editors are known to mangle the file, making configuration fail. Use something like Notepad++, Atom or VSCode instead or at the very least heed the warnings in the file.
+Configure your WiFi connection by editing octopi-wpa-supplicant.txt or wpa_supplicant.conf on the root of the flashed card when using it like a thumb drive. Important: Do not use WordPad (Windows) or TextEdit (MacOS X) for this, those editors are known to mangle the file, making configuration fail. Use something like Notepad++, Atom or VSCode instead or at the very least heed the warnings in the file.
 For most WiFi networks, you'll edit the section that looks like this:
 
 `## WPA/WPA2 secured`
