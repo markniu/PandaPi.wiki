@@ -1,4 +1,4 @@
-1,Edit the Configuration.h and configure the 3 options like the following:
+### 1,Edit the Configuration.h and configure the 3 options like the following:
 
 `#define SERIAL_PORT 1`
 
@@ -6,7 +6,7 @@
 
 `//#define CR10_STOCKDISPLAY`
 
-2, Edit the Conditionals_post.h
+### 2, Edit Marlin2.x\standalone\Marlin-2.0.9.3\Marlin\src\inc\Conditionals_post.h
 
 before 
 
@@ -16,7 +16,7 @@ after
 
 `#if 1//HAS_TEMPERATURE && EITHER(HAS_LCD_MENU, HAS_DWIN_E3V2)`
 
-3,Edit Marlin2.x\standalone\Marlin-2.0.9.3\Marlin\src\lcd\extui\dgus\fysetc\DGUSDisplayDef.cpp
+### 3,Edit Marlin2.x\standalone\Marlin-2.0.9.3\Marlin\src\lcd\extui\dgus\fysetc\DGUSDisplayDef.cpp
 
 before:
 
