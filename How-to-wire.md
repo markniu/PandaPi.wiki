@@ -3,21 +3,21 @@
 
 board V2.0
 
-<img width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/44915.jpg"/> 
+<img width="550"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/44915.jpg"/> 
 
 
 board V2.5
 
-<img width="900"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/504185717.jpg"/> 
+<img width="900"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/504185717.jpg"/> 
 
 Thanks @Johnny Johnsen he draw this 3D wiring
-<img width="900"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/wiring3d.jpg"/> 
+<img width="900"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/wiring3d.jpg"/> 
 
 ## 1. configure dirver :
 
-<img width="600"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/410105910.jpg"/> 
+<img width="600"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/410105910.jpg"/> 
 
-<img width="1200"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/173453.jpg"/> 
+<img width="1200"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/173453.jpg"/> 
 
 ## 2. connect to LCD128*64:
 support 2 type of LCD128*64: 
@@ -28,15 +28,15 @@ support 2 type of LCD128*64:
 exp1---->exp1
 
 exp2---->exp2
-![connectors](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/enderlcd.jpg)
+![connectors](https://gitee.com/luojin/bob_robot/raw/master/imges/enderlcd.jpg)
 ### 2)connect to RepRapDiscount Full Graphic Smart Controller
 exp1---->exp1
 
 exp2---->exp2
 
 The notch connectors on this LCD panel are reversed. Cut the notches on the cable and insert them upside down.
-![connectors](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/reprap.jpg)
-![connectors](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/exp1.jpg)
+![connectors](https://gitee.com/luojin/bob_robot/raw/master/imges/reprap.jpg)
+![connectors](https://gitee.com/luojin/bob_robot/raw/master/imges/exp1.jpg)
 
 ### 3)Configure
   disabled the "DGUS_LCD_UI_PANDAPI" in the Configuration.h by adding `//` , the default configuration is for serial screen.
@@ -44,7 +44,7 @@ The notch connectors on this LCD panel are reversed. Cut the notches on the cabl
 `//#define DGUS_LCD_UI_PANDAPI`
 
 ## 3. Fans:
-![fans](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/fans.jpg)
+![fans](https://gitee.com/luojin/bob_robot/raw/master/imges/fans.jpg)
 name | 24V | 3V-20v |  | gcode control  |
 --- | --- | --- | --- | --- 
 FAN0 | 	Fan0a | Fan0b | hotend | it will be opened automatically if the temperature of Hotend0 is higher than 60°C.
