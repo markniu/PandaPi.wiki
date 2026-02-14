@@ -5,9 +5,9 @@
 4. ####  autorecovery fuses and isolation components for over-current and reverse polarity protection for board,drivers,raspberry pi.
 5. ####  no wiring for TMC driver sensorless homing and uart mode.
 
-![board diagram](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/504185717.jpg)  
-![board diagram](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/44915.jpg)  
-![board diagram](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/pandapi_gpio.jpg) 
+![board diagram](https://gitee.com/luojin/bob_robot/raw/master/imges/504185717.jpg)  
+![board diagram](https://gitee.com/luojin/bob_robot/raw/master/imges/44915.jpg)  
+![board diagram](https://gitee.com/luojin/bob_robot/raw/master/imges/pandapi_gpio.jpg) 
 * ## Hardware resources v1.0 
 RaspberryPi | Pi 4B/3B/3B+  | .
 --- | --- | --- 
