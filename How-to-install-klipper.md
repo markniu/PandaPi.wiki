@@ -32,7 +32,7 @@ cd ~/klipper/
 make menuconfig
 ```
 Select the appropriate micro-controller and review any other options provided. 
-![menuconfig](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/4622.png) 
+![menuconfig](https://gitee.com/luojin/bob_robot/raw/master/imges/V28/4622.png) 
 
 Once configured, run:
 
@@ -42,11 +42,11 @@ Once configured, run:
 ### Flashing the micro-controller
  Configure the hardware with jumppers and line (you can remove that yellow line after flashing which is only used for resetting mcu when flashing)
 
-<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/29113109.jpg"/>
+<img  width="550"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/V28/29113109.jpg"/>
 
  then open browser enter http://your_raspberryPI_IP:8181, click the "Run Klipper mode",it will flashing the MCU 
 
-<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/96832_o.jpg"/>
+<img  width="550"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/V28/96832_o.jpg"/>
 
 
 ## Configuring OctoPrint to use Klipper
@@ -237,7 +237,7 @@ max_z_velocity: 5
 ## Wiring:
   put the jumpers on the H4 to Klipper printing mode.
 
-<img  width="550"  src="https://gitee.com/markyue/pandapi_wiki/raw/master/imges/V28/154833.jpg"/>
+<img  width="550"  src="https://gitee.com/luojin/bob_robot/raw/master/imges/V28/154833.jpg"/>
 
 
 
